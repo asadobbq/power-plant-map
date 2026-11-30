@@ -1,66 +1,57 @@
 {
- "updatedAt": "2026-11-29 11:43",
+ "updatedAt": "2026-11-30 12:01",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
   {
-   "title": "통합 앞둔 발전공기업…1조원대 해외 LNG 투자 재검토론",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TWmM2b0dhYU1qZS1xbzUzdmVFRU1FcnNST1IxVlp2UUhSdHdLU0lLY0xKRzB2ZVRNWjZsM2czaHozbC1uZWUxM0g4d0pmdVNHUlE?oc=5",
-   "source": "매일경제 마켓",
+   "title": "이재명 대통령 “원전 여력 있으면 추가 검토”…공론화 참여 강조",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fVkNRMy13a2FBM0xVOGpXN3g0V25VbHVJV2NlbnpmYmdSWVFMTGNPeUxxbzJScTJZZmMxTjVKSXh1Z0tiMnMxNExsV0NyYU4ySXR4TGtJblozaHJDcXc?oc=5",
+   "source": "기후에너지데이터뱅크",
    "date": "2026-11-29",
    "tags": []
   },
   {
-   "title": "[12차 전기본 의문점③] 누적된 전력계통 문제 어떻게 해결?",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9raXdwd0tfdUE2dmNOZnhGcGh6YVd0Y3NCNU1HM1ROV2YzYVFWbFhHSG9Yd1o2MGE4VVVScFZrZkcxZFBicUlkZ19pTUg5VFFOeXpaZW9fdGFWdXFZLW5Idlhn?oc=5",
-   "source": "뉴스;트리",
+   "title": "李, 신규 원전 추가 건설 가능성 열어…반도체·AI 전력 수요 대응",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Zc0tGRmRNUGZMVlJabmVnZFQ4Qm1xb1VKQzlfYjB6c18wUkttX0FXdS1icUpLRTN2dnlqbWlTS2s4TTRvRGs4Z2U5YVUyWGNoa29leUFLNmJ3RzVYYnBHbThad0ZoVDBHdnNwSFVWb9IBc0FVX3lxTFBLRUdvLXZaU2FjUFY3N1FacUx5d3QwNkppRlNHNVg0U3NLakNLQ2NNVDhoVXVHT0RQLTlnV1hPeFBDa1o1UEFDNWZsaFBPejB5YWt2QTJ5Qk84b09rSHlpajNFNWg0THM1RGE2VHZiZzl2dDA?oc=5",
+   "source": "데일리한국",
+   "date": "2026-11-29",
+   "tags": []
+  },
+  {
+   "title": "李대통령 \"전력수요 폭증…기존 계획 외 원전 추가 건설도 검토해야\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YRUQzSS1WTzQ2emR3azZVRThWWjBzbFFLMHd5S0JOd21FdFYxbkM1SE9Fc1BYNEg0SC1KdGhMVWV4RFdrNnBMcEZxbG5QQXBTcnFacFdRNjB2QzJfTkdJXzFjQzBuYkI2SnpUNVFVZzc?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-11-29",
+   "tags": []
+  },
+  {
+   "title": "충남도의회, 정의로운 전환 특위…석탄화력 폐지 대응 고용안정·지역경제 활성화 모색",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5vMmlCLXdDQXBaV0gwM2p2cjJkUmZVSUs5OFM4RFpfdDRMOEpDMWFtQUk5NS1GMS04UHBreTlsZ240dGlaNUE?oc=5",
+   "source": "뉴스충청인",
    "date": "2026-11-28",
    "tags": []
   },
   {
    "title": "충남도의회, 석탄화력 폐지·해광호 수색·재선충병 대응 나서",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JNUtBQlZBOXMxRWpkSnQ0T040SUNGbDZKalRIVWdvM0JKcTdoMTQ2VThzblV1T2hESjN3SDRpTW1xRkxIZG1UZk9BT1hlaGp2endRek00TmJiZ9IBWEFVX3lxTE94Ty1wdk5pZE9rdWZQY09kTnNlLWZwaVphRko1d2JKd2ZWTnRqaHpQVFZ1ZkI3YkF3NjdZeHlaNFdXSnhiNXhhQmVlQjVnZ3phd3Zzak5LQUw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94Ty1wdk5pZE9rdWZQY09kTnNlLWZwaVphRko1d2JKd2ZWTnRqaHpQVFZ1ZkI3YkF3NjdZeHlaNFdXSnhiNXhhQmVlQjVnZ3phd3Zzak5LQUzSAVhBVV95cUxPeE8tcHZOaWRPa3VmUGNPZE5zZS1mcGlaYUZKNXdiSndmVk50amh6UFRWdWZCN2JBdzY3WXh5WjRXV0p4YjV4YUJlZUI1Z2d6YXd2c2pOS0FM?oc=5",
    "source": "아주경제",
    "date": "2026-11-27",
    "tags": []
   },
   {
-   "title": "충남도의회 정의로운 전환 특위, 석탄화력발전소 폐지 대응책 점검",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBveV9SLW5mWFJ6dzlwc05kaEg5T3V6NW9VXzlZQkpNWkwwbXN3U0ZkcTgxQTlzZ00yYXczalMwWWRQb3dLNnd1N1JJdFpTajlWUU1lRDRETXZycXhuWnlNUVNWTHBETTV1UndFYl81eHdaUUJY?oc=5",
-   "source": "아시아뉴스통신",
+   "title": "석탄화력 폐지에 노동자 76.5% 고용 불안… 충남도의회 “실질적 대책 마련해야”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wX3pZdXNHTTk3R3FVb0hVaGFsNGtXLVFfUkdxNkdSeWxJekhOdnlCTnB4RnYySFlzY0VwM3FEcGg1UThkLUJELTJzdVAtbHNHakpaRUxLZmROVDVOVUIyei1Vc2RVMU8yNlhJ?oc=5",
+   "source": "현대경제",
    "date": "2026-11-27",
    "tags": []
   },
   {
-   "title": "부안군 “발전공기업 통합 본사, 새만금이 최적지”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QQUdNWDB2OVlXTGszSnJxVDRuMTBIMm81elp6Tjk2TUxLeHFXTGZ6aEhqVDRWZjVrQmJzOUFaWXFHRjNBRjVzeUxZS0dQclhhVXBNNFAwUjk1clgtQnk3SC03Y2xOMjJwNEhISnhyRWQ0NGktT2fSAWZBVV95cUxOUERZc3gyS0tfUnRWSDMwaGRYUFB5c2taSXl5a3B1dG1PTHBvQzl1M3Q2a2xXcVFvT21vcFZoSFlaNjVybzQxdENjNVdldUNSclRqOUVTT05kcEpsMFpDU19ORkFHSlE?oc=5",
-   "source": "동아일보",
-   "date": "2026-11-27",
-   "tags": [
-    "부안"
-   ]
-  },
-  {
-   "title": "[단독인터뷰] 권익현 부안군수 “석탄화력 시대 저물고 재생에너지 시대 도래...발전공기업 통합본사, 반드시 새만금 부안으로 와야”",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ycTIwNnFGdXFGUlZ4TmdZdjF3TkFSNGk5c0Z2Y2M4UHg3S1hUeEhfNzBtUHVFVUI0ZlVZRF9iX1cyc1ZkclA4c21mOFNxYWRJU2VmQkhteVJTZ2JncUVvQ2s1aWpKaUU?oc=5",
-   "source": "산경e뉴스",
+   "title": "김구연, 하동 LNG복합발전소 민·관 간담회…추진현황 점검",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pQ1lJdmxYLUZXVG9SU2NGQWZFX2VTTFUxQVVnLUZkUEE5d0t0Y3oxeXViTkdZSVZsRnRqUGlpQmczOUJkRFNGWm82cmVDamJJRkMybDVRNGV6LVU1ZVAtN1lWc05LLTNWZ000X3B3?oc=5",
+   "source": "https://www.newfilenews.com/",
    "date": "2026-11-26",
    "tags": [
-    "부안"
+    "하동"
    ]
-  },
-  {
-   "title": "석탄화력 28기 폐지 앞둔 충남도, 대체 산업 확보 시급",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PNW1aZ1BVeVZtczFaSlBOMDIxWkJINDFpTWtnY3ZqOHYwQzVObTBNdDh2WjFXcnVmeDRMaWVjQVc3b2haYUFRaThvTXhpSlN4M25IaHRISU5ZQUnSAVZBVV95cUxQMTA1VUpjcTJ2YXVGNXduN294cnhrNUp3cjhVMFFoWWN6TUZKQU95SU5BUGJ3ZEFaS0NnVHJLZGhMS1c3c19HcTlVbTNleDdrdGItOU1qdw?oc=5",
-   "source": "더팩트",
-   "date": "2026-11-26",
-   "tags": []
-  },
-  {
-   "title": "석탄화력발전소 폐지 대응 ‘정의로운 전환 협의체’ 출범",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GZDdyUmlybWdNWFFTeDJvM0tVS0lCTU8wMFFUSW42TU1ham9TM1BZVFI5WG1Db0dMd01KcEJ4UGNwWENidC0tVXRjMEFtT3lRLUFnYnR1UHcxMG1pSWNlTGxiUW5PUksyeG5SN0JR?oc=5",
-   "source": "뉴스홈(newshome)",
-   "date": "2026-11-26",
-   "tags": []
   },
   {
    "title": "(설명) 정부는 미래 전력수급에 대해 국민들의 다양한 의견을 충분히 듣기 위해 공론화를 추진 중입니다.",
@@ -86,13 +77,6 @@
    "tags": []
   },
   {
-   "title": "김성환 장관 “12차 전기본, '탈석탄-AI-산업경쟁력' 복합 고려해야”",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04TnpOaGdDVWhWS0VxTm5rUEctQ3FXblJ6dFZraFBJRmEwSFI3b3lTOTFIaDJmSzJiR1p2Q05yQTFyd0tHaEdYaVR5d2huRGZmSGNyYW1weWJsQ0phUXJKbFY4UkdFQQ?oc=5",
-   "source": "인사이트N파워",
-   "date": "2026-11-26",
-   "tags": []
-  },
-  {
    "title": "원전 공론화 첫 공개행사, 토론 대신 설명회...전력수급 해법 시각차",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56aXFoT2ZLOWpfTkxSend6RW9tT3lLek9SSmFTcno4SnZyWWcwVkN4UmdQZEJMOEdrTHhTYk5xRUJTcmlnS3pKTFliXzg0UHdpX29IVHZ2UEVoSmxrLTFOZjVXN3VxUXc?oc=5",
    "source": "M이코노미뉴스",
@@ -100,30 +84,37 @@
    "tags": []
   },
   {
-   "title": "원전 공론화 첫 공개토론회…전력수급 해법 놓고 확대·감축 측 시각차",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcVZINEU0aFh3QWJReUxqck5UdlFRdnc5VmIyMVBlSGVVa2djeGloR0JIUVBvR0lJTDk2YmhkUTV0U1ljWkxJMmI5cGEyZThzUVNOSWVaZ3pyUmFqbi1raDU0SFZvXzhpYWJiTdIBcEFVX3lxTE9fS3dHVmgxRVNCcmhsZE1LQjZMdUYzUTJhYmZjMmhNOXBOZFBmOHVDd1ZGZTJyeFBFdzlxM1c0YW5hS0tiY3pudnhZYjFVTzJQbC01UlFrZlRDR1RYVTdlUTV5REN4cld6bThQZEN3UE0?oc=5",
-   "source": "전기신문",
+   "title": "‘전력수급기본계획을 위한 원전 공론화 공개설명회’",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlRFZFTnBZY3U4VWV3LWRmODJQcVNSNDJRWDJYcW1OMk1jWHlCcEM4ZElnS0hhN2k0M1J6QzM3b1Z6azJERDNETDFtMHhvTXMxa1BhR25pS0RENHJR?oc=5",
+   "source": "뉴스핌",
    "date": "2026-11-25",
    "tags": []
   },
   {
-   "title": "현대엔지니어링, 용인·호남 발전소 건설 2.3조원 본계약 체결",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wNk5JeDZKMG1zeTc1OGxfNEF4VEh0aFJLY2Q2N0ZzWURqVW9oWVpvQ0JuUFhOd1lCaVFzczZaeHIwN2JlT3c?oc=5",
-   "source": "시사코리아",
-   "date": "2026-11-25",
+   "title": "김구연 경남도의회 경제환경위원장, 에너지 전환 조례 제정에 이어 현장 현안 챙기기 나서",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtNVVfMlRiX1dISDlpeVVvcHdMM3Yxc0JmZGp0MDA2a2xMUzdCeW9QMzhfVldwYS1ETDJwMHdwV1NiczdTQzEyNklLSGVwcGRRY3czTXdHYVVROTd3MGtBd3Ytd0U?oc=5",
+   "source": "누리일보",
+   "date": "2026-11-24",
+   "tags": []
+  },
+  {
+   "title": "폐지 대상 화력발전소 37기 중 22기 충남에…발전공기업 통합본사 유치 촉구",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1abUR6VnlmVXkwc1lHMUhBZ2FjZHhKNzhqTUtsekxBc3hnSlpRLXdBeHhNSWJPQ09BT2ljUkpZeWxiVTBueHdaSFNJdFVtOUhCbFhtakdZLTU2UkE?oc=5",
+   "source": "에너지경제신문",
+   "date": "2026-11-23",
+   "tags": []
+  },
+  {
+   "title": "“석탄화력 폐지 부담, 노동자·지역에 떠넘겨선 안 돼”",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fdWZfRWVIcDJPYkx3UEQ5MVlIYV9oUm0wUzR3Zm5GemFZQlFGYjRnVHQ3cTlsd25wVHFjbUNveml6dFJ1TTA5Zmt2TVpXeW84emUyOW1BVGZzV0NpcFEyZWhiVF96S0pR?oc=5",
+   "source": "환경일보",
+   "date": "2026-11-19",
    "tags": []
   },
   {
    "title": "내년 9월 시행 앞두고 석탄화력 폐지지역 지원 토론회 열려",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50OWtuX2xKTjYxVU9LZ1h1eFhlUEh4OTNfbEtaaVR3Q09UZHplYXpGeU5ycDc1cTBQbHNseVhNOUlyN00zTUZLSEljZjliT2RMRlJaUVludmliR1lkajE1aTZ0YlctOUk?oc=5",
    "source": "M이코노미뉴스",
-   "date": "2026-11-19",
-   "tags": []
-  },
-  {
-   "title": "국회서 '석탄화력 폐지, 정의로운 전환' 토론회 개최",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZTVl6bkNkOXpKdU04YlVPTkhPVmM1RDBXVk9HNEFXN3p3aXhVOHVkWXU5d1drTTdocXJQS1BFRmxxZE5rRUNWQWl1b091WDJ6WTNfS05vbEswQzhsdnp4aE5tVlhUeWlWZXFhNHhPSldsd9IBdkFVX3lxTE01dGhMR0p1UzBHVXFlNy14VW9KNTdTZEc1MTFsM3hRSnE4MnBSS2RFRWRHbGxOLU45VHJ6NVMxVXB4eWRaTDd3N0dpV00yTlZvYm1rYjNIQ19qM1JDUmlLbGZMU04ybHFwYmJ4d0VYamlGLWNvZ1E?oc=5",
-   "source": "LG헬로비전",
    "date": "2026-11-19",
    "tags": []
   },
@@ -146,10 +137,17 @@
    ]
   },
   {
-   "title": "경주시, 발전소 주변지역 지원사업 확정",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oczg3NUNwU0ZZa1FtdHBvVWZ6X3JzMlloX1M4U1hnbzBKQ1hYbU4zZ3Q3bnlVOXpNUS1QTF9NM0dmSFBHMmY1d0xBVTBDUF9NMjVfelFXZHdGVmFDSkZLNUhQY2dmaTRpZFRPUGUzVW9qaU1EdkZRdkxZR3hzdw?oc=5",
-   "source": "서라벌신문",
-   "date": "2026-11-13",
+   "title": "한국동서발전, 호남 LNG 복합발전소 건설…2030년 준공",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YRHB0QmFyS3I2dGFDbHdLUWhLQXJ4S2JDaTdEYjE3ZndONGZnWklEQVFLY0FQMTZVdWJfZmlmOWc5RngzYldNYmNsS3lpZ2RESGlzWFNB?oc=5",
+   "source": "중앙일보",
+   "date": "2026-11-10",
+   "tags": []
+  },
+  {
+   "title": "동서발전, 호남 LNG복합발전소 건설계약 체결…2030년 준공",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTjFFQWhxWFR0dERMd3U5LW5pMlUybDdGTHV0S24tUFZXRWRMZmdlWnIwXzVsd1R4eHJLei1DRTZZVTlmNlI3T2Iwd1lRTGZNXzRVc01SWjFEdlR5c0FNVGktNmQ?oc=5",
+   "source": "매일일보",
+   "date": "2026-11-10",
    "tags": []
   }
  ]
