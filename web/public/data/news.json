@@ -1,7 +1,78 @@
 {
- "updatedAt": "2026-12-01 19:17",
+ "updatedAt": "2026-12-03 02:07",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
+  {
+   "title": "영흥 행복 드림 콘서트에 주민 500여 명 몰려…도서지역 문화공연 수요 확인",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kTThWbUpBMjYyRGctOTFDaGdiWndWeklvTU9DT185NXpPNlJmTmdiVHIwbFhHdEY2VURNZ2l4ODB5ZDAyZHZSTVI5SVIyOTZJMTh4VndyQjJ6XzNXMWZN?oc=5",
+   "source": "자치의정브리핑",
+   "date": "2026-12-02",
+   "tags": [
+    "영흥"
+   ]
+  },
+  {
+   "title": "여명자 부평구의원, 발전소 주변지역 지원금 8억 7,755만 원 편성에 주민 수요 반영 주문",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6aER1MUhwTEo5N2hPekhUcEkxUHdLazJpREstXzNhRzJLRGtyVnhveHZLc3AwU3NUZVo2Sk43by1zbGJvdU5uY3BTYXkxN29aNHBGcEo0LVlFQ1NCVjJR?oc=5",
+   "source": "자치의정브리핑",
+   "date": "2026-12-02",
+   "tags": []
+  },
+  {
+   "title": "[심층분석] 닻 올린 ‘정의로운 전환 협의체...발전5사 통합·석탄 폐지 앞둔 4대 핵심 쟁점은",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWbDgwcHZDZDYyejdrNXlFc1J2U3l1eFhyQ0trTXBlSVNLaUdGb1ZWalM2eDNZZXBHNmRkZlIwZktscWpNaWJOYmdnd0U5SWhVa0M3d0pQZG5ZajQ0MDBlNlFOTEdXSWM?oc=5",
+   "source": "산경e뉴스",
+   "date": "2026-12-02",
+   "tags": []
+  },
+  {
+   "title": "남부발전, ‘2026년 부산 사회복지 자원봉사 대회’ 보건복지부 장관상 수상",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvOVRfY0dqajItWDhWbjhoaVpxQ0VIa1FjQ2lGQmxKcFlobFhsRVp2MXM5WEg3dmQ0NVBYWFVJaERwSVFZdWJWQWFCOHAxek5EOTVWSzRZN1BHMEJiTDdQR21TMEQxc2VDcFlDQ1VOSzJhZTTSAXdBVV95cUxPZUJueDNRQUsyc214OXVIRXV3YzFnUUxEMm5UbGVaN2t0TlpKS28zeTA5bTBBb3lSR2RRdzdSYktCWFNVcnZZeWt5OThOanpPd0R6RnJqRTRRSFY2T3NseG5XZ1pHUno4ZEtldmx3LVVlam1uLXBSUQ?oc=5",
+   "source": "스트레이트뉴스",
+   "date": "2026-12-02",
+   "tags": [
+    "부산"
+   ]
+  },
+  {
+   "title": "박해철 의원, 국회 연구단체 제2차 조찬 공부모임 개최…“발전산업 구조개편 및 미래 원전 정책 심도 있게 논의”",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qczR3bTk5UWE0em5wQWJaRDQ1UWhuVjRrWTExdXA3UmVUdnE3ZklQa05mV3JuRTdkNndGeVYtTTFQUFJiVTV3OWE4UG1tcWFQbjF2TjhiRVQ0VkdaN3RCYV8weUlDb1U?oc=5",
+   "source": "경인신문",
+   "date": "2026-12-02",
+   "tags": []
+  },
+  {
+   "title": "원전 2기 맞먹는 2.37GW 규모...제주 추자해상풍력 사업자 재공모",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYk45cUxiREx6a09JMG4xdWZUQ2RWX0VITklOc2NhcDllSnpUTFdSMkpyV0hNbzU2emZFLVNJZ3VEa3ZKaW9nWDFqRWhHaGswaVcyekRkc0pGN0JzQmRMaXR1YUNxUVNsSzllQTBMOW5NWk9ZbWlLQ3hxVUZzbFdid0pQTzhHdw?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-02",
+   "tags": [
+    "제주"
+   ]
+  },
+  {
+   "title": "엄승용 시장 \"발전공기업 통합본사 최적지는 보령\"",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NENwaHNpRDNKQ01lYmNLbGVrODlRX04yNWZaUkpjeXdPZi1ORVZERkpkX3VPMG93VHNOWVNpMW9iRVVtamJyaE9kUjVMY1JlcmdhbGpMWlV5TjRmQjEwNEQ0T01nNWUxbUREaFQxek56dw?oc=5",
+   "source": "굿모닝충청",
+   "date": "2026-12-02",
+   "tags": [
+    "보령"
+   ]
+  },
+  {
+   "title": "석탄 폐지 노동자 고용안정·정의로운 전환 대화 재개",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LR2dUbzlXYzNQTGFaemJNcWo1Um44cXhUeFV5d3VRY1IzaWpmekZFWHlCZFZfaXVoenZpRXppOEgzblhCMVV6X2RiTUYtVUtyaXpoZlIyOUpQb2lPMlRIZUZaYllYakE3SU03bkVmRHo?oc=5",
+   "source": "매일노동뉴스",
+   "date": "2026-12-02",
+   "tags": []
+  },
+  {
+   "title": "미래 전력수급에서 원전의 역할, 국민과 함께 논의한다",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU3ZRSHRJd2lETTBJNXVaaXQwSk1yckY2a3dNU3ljNHhVT3g3UnluY2NvVVJBYjdxcFBTYTBxWXhsNmtYMnFTSDM0dzFBRG5jSElCc2RFRjhiNk1OaVgzd0RVTGlXX3ZlWkdtLUpRQzJBTUdFNmxPV01XZlpiOTRPcEd6aTg3N01yY3A0?oc=5",
+   "source": "서울Pn",
+   "date": "2026-12-02",
+   "tags": []
+  },
   {
    "title": "석탄발전 폐지 후 ‘고용 안정’, 노사정전 대화로 모색",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XZFA3TFgwSXMyRFF5T0NwdFUwM2gtQk15TEJQVVJ3anlYaVMyS1J6b1R6WjkxVE03T2NldnVFb3NXaGJnQWNWbm9wOEd2UDM0czJDNGZ0YUg4aTRuWV9OYlFiSzMwVTJob0hpakFn?oc=5",
@@ -10,27 +81,11 @@
    "tags": []
   },
   {
-   "title": "석탄발전 폐지 눈앞…고용 안정 대책은?",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYkdtcjY3NGdJNmpBRWZSYTQxQktDX2ktUmZWSlhiNkhPWFRjT3g1Q2NpVjhLVGMxb29CcFZTaDRJRHdXV3dtMk0xRW1LTkVlbXVMQnN2TGFpYmdqUTBGTkI3cm55SEp1?oc=5",
-   "source": "뉴스경남",
+   "title": "서부발전, 석탄화력 폐지 따른 협력사 근로자 고용충격 완화 ‘앞장’",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JLW9ySXpYaFJnX2J0ZnpLdFJDX2g2c0x1dXhIQ2pHLV90a2dpNXN0a2hfOElDNXNpNHZaSUJjc1pralZPQWw3aThQZUNQNmlNV3N5RDJVcXQxOTlnMzRNcnZjaU10R3dnWk1WWTA0YmnSAXBBVV95cUxOSS1vckl6WGhSZ19idGZ6S3RSQ19oNnNMdXV4SENqRy1fdGtnaTVzdGtoXzhJQzVzaTR2WklCY3Naa2pWT0FsN2k4UGVDUDZpTVdzeUQyVXF0MTk5ZzM0TXJ2Y2lNdEd3Z1pNVlkwNGJp?oc=5",
+   "source": "에너지플랫폼뉴스",
    "date": "2026-12-01",
    "tags": []
-  },
-  {
-   "title": "GS파워, 발전소 주변 지역 상생 성과 인정",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXam1CV2VON3NvTHVnYmN2TWJRaHEzVzNPMDFNZXBJRzVnSGpXQVNoZ0pndEtFX3NfWUFpcWNDNC1mcVBCcVN4ekNzcXBCTnpraUNrT2lUVEMtMTJFcnp3cGlUZw?oc=5",
-   "source": "국토일보",
-   "date": "2026-12-01",
-   "tags": []
-  },
-  {
-   "title": "345kV 신장수~무주영동 간 송전선로 건설사업",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zSXZsS2FsSDR4aG9CcExLaWFXWDdTMjJXZEFQWGIwMUk1a3I5WkJYbkx5ZXljMzBhSVRHZTRPUWI0OEM4by1TR2t4TnFIek94SHJnNU1NUl9VQ3FqZlRERzlOMGxpUVVINnFR?oc=5",
-   "source": "동양일보",
-   "date": "2026-12-01",
-   "tags": [
-    "영동"
-   ]
   },
   {
    "title": "제주도, 추자 해상풍력발전 사업자 연내 재공모 추진 중",
@@ -42,27 +97,9 @@
    ]
   },
   {
-   "title": "[현장] 16조 원 규모 추자해상풍력, 제주도는 추진한다는데…백프링핑서 40분 넘게 쏟아진 질문들",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DTXNJdmIwT0swSzFYYVM3a0lyRVhWd09CbTJmdF9VSFJSc2g1Q3ItY0RJeDNWZGFNQnI4MkYtRjZkQjI5UGxDUG1zUjkyNWhLVmNOeTVsallvQlJ6b0laOE4zVEdkSHhLS3lrTA?oc=5",
-   "source": "뉴스N제주",
-   "date": "2026-12-01",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "정부만 바라보는 제주 추자해상풍력…12차 전력계획 반영 '불투명’",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94aV9HY2lXTkhEcEVOalZDN0pzMHFJMlVRS3dxc0N5bzVRYTdOSkpKdFgyckFpNEFDN3ZpaW40ZkFGT3J0eEU1SGt3eVI2Z1BDYVNpT2hMVlgxQVNiTFFqQXRvNzhlb2VUQTM4?oc=5",
-   "source": "BBS불교방송",
-   "date": "2026-12-01",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "서부발전, 석탄발전 폐지 앞둔 협력사 근로자 자격증 취득 지원",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VRW56MTRMQmJRV1hWZTJlQ18wVkM0WjZmQ19IVmJqNF90VGVqRzJSRE90VHBqa0ZLeUhtV0ZKYjFQX0U0bk5rbXpBbWg?oc=5",
-   "source": "전자신문",
+   "title": "[초점] 석탄발전 폐지 앞두고 노사정 협의체 출범…고용 공백 어떻게 막나",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfS3loWXhhVW80ZlFna3FUMFpLRm1rUU05b0JBZFA5OVZPbGZOVHU3TWJnWlE3UnEyNnJEajQtMnJDLWJXandjVkhUbWwzc0VDbXNwOVdVRzNjVU5TZjYwRU1MQndxMzI0X19tcjlqRTEyQQ?oc=5",
+   "source": "에너지데일리",
    "date": "2026-12-01",
    "tags": []
   },
@@ -74,36 +111,6 @@
    "tags": []
   },
   {
-   "title": "기후부, 석탄발전 폐지 ‘정의로운 전환 협의체’ 발족",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PbkRhbHRHZllOeVVwWkdkcGpDcU81SFB4Mnhha20zWW9iNVhINFZqSVRqOGNSYWtrSGNwWlk3M0ZMOUFDbWlSbDM5QTNxemZMVGRZOHhTa0MxOHVWV1JEVElFN1dXSmR3aENaLXhB?oc=5",
-   "source": "투데이에너지",
-   "date": "2026-12-01",
-   "tags": []
-  },
-  {
-   "title": "신정훈, 발전공기업 통합·에너지 주권 강화…나주·화순 현안 해결 총력",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ScFFMQzB3enZkcnRfM0d3LXFMWkR5SHBYSWNSWnNUaUR4UHRjNUdxY05JZEQ1R245dlFfMGZ5Qm1sbmtZbzFWYnBQeGVocDV1YlgtQl9CR0Zmbm84T2k1amNMZ19pZw?oc=5",
-   "source": "전남타임스",
-   "date": "2026-12-01",
-   "tags": []
-  },
-  {
-   "title": "발전 5사 통합 실무조직, 75명 체제로 확대 개편 속도전",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IVnh6WDdIUV9zTWlFZ0ExQjFvNG43Mzc3ekNEZ2N2SzVyNFRGOFB1ZW1hODRRSWcyQWlBV3g5Zmd5NmdGUjFnTXh2N29mRFZXUHJNa1dIVkw5bDBXTjh4SElCUEpQVkRvdWpLN9IBcEFVX3lxTE1wZ0hiVE9OS2l4ZExrS2xDY3J5OU54Vk9fdGdockRlbXNTaHNYaFdYb3ZtNjIxVWRzSWg2NUp5cnhoTk02TUVId2RoTDBZdXRUb056amxLSzBnQUlTME9LajZybHhFakNNQl9ERGVkdHA?oc=5",
-   "source": "중앙뉴스",
-   "date": "2026-12-01",
-   "tags": []
-  },
-  {
-   "title": "동두천시 왕방계곡 숲길, 시민 안심 위한 안전 점검 완료",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqdWVKWm4zY1E1b3NWdDFOUXQ0Z0FaM2RZQk9zQ1JkbzN6eGMtNTdRQ2F3RE14dkNDUVZEeU5ZdURBUGVsY2JNaThmNjVKU3ZwTDdVUjE5VGZxMHpSRjMxcHhsN09HNkZTajJDMQ?oc=5",
-   "source": "한국사회복지저널",
-   "date": "2026-12-01",
-   "tags": [
-    "동두천"
-   ]
-  },
-  {
    "title": "여수, 발전공기업과 잇따른 상생 약속...지역 건설경기 숨통 기대",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvTHRRLW51MEJXWHJmQ0xIODBPSGZrNExqdEJuQVVvdkVLenhjMXl6S1lETlh3UjBLczU3RFVHcFVjR25OMmVlUlJpaFNSOW5VVTJ4UEZhNEtfU29OYV8yWmtENk1HLXc1?oc=5",
    "source": "남해안신문",
@@ -113,32 +120,20 @@
    ]
   },
   {
-   "title": "[에너지포커스]계통 안정 위해 ‘캠퍼스 효율화’ 절실...4년제 대학교 에너지효율화 만으로 연간 200GWh 절감 가능",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FdEh6bEVLTU5WZVBvWXd3STkwOU1EYl94MWRHdmFFR2ROYTg5cWI3eUwycW40NEdEM3dTUEwwNDRzZ19yemJLQUpHY3JweG9PUEloWEV1QUk4Vl9KRDd5Z3V6SGdlQlk?oc=5",
-   "source": "산경e뉴스",
-   "date": "2026-12-01",
-   "tags": []
-  },
-  {
-   "title": "노후 석탄화력 대체할 ‘고양창릉 복합발전소’ 건설 본격화",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpaHpBTlpnVy14NTZydEhWZjJjaXRLM0trMk1VMUFTaktpTVp6RDViTGtWUW5obHdqSzc2MGJWYmxXeFBQLW9IYzhRemZoM0VvVnk3ZkZtTjFEZFREWVhfVzlRWHl6OVE?oc=5",
-   "source": "산경e뉴스",
+   "title": "탈석탄 영향 최소화…대화기구 ‘정의로운 전환 협의체‘ 12월 1일 출범",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NEwwdE54YVFna25sbU13c2k0am4wemNKMDF5VWdtbHJrQnM5XzQ0V05ZTTYycFJZTjR2cGI0c2lJSFhna3JYRHdaT1lnWjQ5SUpxZk1fZXhXTUp5bHViR0xVMEhhRklHaWZFWVNVcEZsVTFj?oc=5",
+   "source": "부산일보",
    "date": "2026-11-30",
    "tags": []
   },
   {
-   "title": "남부발전, 두산 컨소시엄과 고양창릉 LNG발전소 건설 계약",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjajhHcWREYXZtY1BkLXpYYUxzR0VraWFFX253N2tVYVFVTmxKT0ppVVBmamtNTFQ5ZnA1LVA0NjlrR2NWQU5WSVM5WlVmZG0yUVgtMDh3YjJSRjN3SGNaQ1lwOHlyRmJwMlNCVHRNWXNqd1BWNmkwVlFBd9IBgAFBVV95cUxQckxrRDJpMF9HczVWSE11NUVMUlRPd0NUZGJ3WWNrdjh6Nldrbm4zc0laSGpVczhsa2MzMmt1U1BkbXp4ZTh1ZkNEZ1BWU1M3Vl9YM0ZMTVg1V0tGVVZkNHoxenhScmtVMk1fRFNVUk5QU2xIVm1mWnVrV3hFcC1HNg?oc=5",
-   "source": "뉴데일리 경제",
+   "title": "남동구 위드인천에너지, 남촌도림동 학생들의 꿈에 희망 보탰다",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Kak1VazhSZnp2Q3k3YzBocUNrcG90cTlaZlk4bG9FVVRqQXRHQk5sU2dNR3loREhZSFNaQ25oUGc2RUVtN3ZZajhRVlhCb1AxcURTWA?oc=5",
+   "source": "타임뉴스",
    "date": "2026-11-30",
-   "tags": []
-  },
-  {
-   "title": "남부발전, 두산컨소와 고양창릉신도시 복합발전소 건설 계약",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tOXFXZTlOc2R0U0Q5SEU1UlFSbENQdzRIWTRydWc5dllnbm96UEFHVXMxU3A5Z2FubTVOZVRyNUU4cnhGb0VISF9ad2QwRWdDSlFLRFJ0ZWhFcDBiN182dTRXZ2wzalVqdndNSnpaWGJtaWvSAXdBVV95cUxQZkJ2djFwYjVlVHBTOFZJbHZNenUtekptYWkyWDc2M2YwbmJDRy13ZDFLX0dtaklGdVZJN3hhOG04bnZLeDNOeTRfb1VqY25zRFdKbTVRakZyVVFfNGNoWjMyeXJyOVB1ak4wRzdXQUhmZDVtd1VHYw?oc=5",
-   "source": "핀포인트뉴스",
-   "date": "2026-11-30",
-   "tags": []
+   "tags": [
+    "인천"
+   ]
   },
   {
    "title": "위드인천에너지, 남촌도림동 학생들의 꿈에 희망 보탰다",
@@ -189,6 +184,13 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ZnFFMFdZT0dLUmlzZDdRQjNzQnNZTmwxbURHbkc0MlJLNndLQVZyS3kxWERyRW8xRHBSazdLdDRiY1J2SjZZbjBJY01ZdDZUV0RVQkcyUngzMy0xcl84OUg0a3ZhUQ?oc=5",
    "source": "일렉트릭파워",
    "date": "2026-11-27",
+   "tags": []
+  },
+  {
+   "title": "(설명) 정부는 미래 전력수급에 대해 국민들의 다양한 의견을 충분히 듣기 위해 공론화를 추진 중입니다.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pZ0Y4dV8wZ01UdGVxUWtFOTR6MFhrWE94bmNwT3hVMTk0SjFzNDVqcHhXWjF3QldGTThLZUVhYnNSU3RpMUxJQU5DdnlEdjR4eUExR0stUzVLeWFsQlRQdkt5R1k5amw5UDJicU9EVQ?oc=5",
+   "source": "대한민국 정책브리핑",
+   "date": "2026-11-26",
    "tags": []
   }
  ]
