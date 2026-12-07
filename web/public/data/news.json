@@ -1,7 +1,46 @@
 {
- "updatedAt": "2026-12-06 11:52",
+ "updatedAt": "2026-12-07 11:56",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
+  {
+   "title": "석탄발전 폐지 대응 ‘정의로운 전환 기금’ 추가 조성",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xLTRpSzIxenhWenJpaWZDc1NudG9MUWozaURZY25BODFKT2hsNWN5ZktxWEpiRzBlWHlDT3Y3Y3JncktsQlFTUjZYX3lQOWRNazdBUUpydG1SLTNtS0ktcTV0cnZfdXdfYVHSAWxBVV95cUxOVjZoa0FzbE1DaGxiczZOa0ZfbzZQcEJEWElLQi1pUjRLVXNyaW1wem9iZG1xSVpUd2FSNldKUDVhMXh2VWFXSmRKeXdGTEhpU05Ub2NFcFc0YTNub2s2WXRGSmpxdkRTSm5mQ2I?oc=5",
+   "source": "충남문화신문",
+   "date": "2026-12-07",
+   "tags": []
+  },
+  {
+   "title": "태안군, 농어촌 기본소득 공모 미신청…발전공기업 통합본사 유치 '우선'",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nTnI0U0hoeldLbFQ3V2g5WjFLWEl6RktXeTVOY0VwcEFZcHFOYld3QzZ4Mm9Ib3BZUlFIMm9vcHdySWI3RWxmQnpRTlY4SEpuUmZuNl8tS281TTZ6UjlCRlljNE05cGdWX1laVS1WR3FfcjdvVWNjY1Jn0gF_QVVfeXFMUDJ1S0tMU0NHcmZpcktaZFFCNTZYQ0pjeGZZUGNNcDI2bVZVRmN4eWpRTURlRkdwZVpDcTBPYmMxaDdwVG5mMzE2Nmdsd2xienpoYldOQThMV1Jpc1ZBRkVOU2lLN1JwTU93WVdrX2NydEJMR1c3cEQwOGQ3S3VOVQ?oc=5",
+   "source": "뉴데일리 충청세종",
+   "date": "2026-12-07",
+   "tags": [
+    "태안"
+   ]
+  },
+  {
+   "title": "발전공기업 20兆 LNG 발전 신설 ‘빨간불’",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JSkxaTkdvMUphRER4eUhGeVY3ajdNU3BuUVkyZktTNDZPek1uN2x0YWwtZXVSTWpaRHpWZDdXYy1KVzd2U3B4QlVyamdhZTZPZXYzMzg0bzJnWm8zdlJsbi13Vldsbm54Sl9MdS0zLU9lT3Bj?oc=5",
+   "source": "대한경제",
+   "date": "2026-12-07",
+   "tags": []
+  },
+  {
+   "title": "에너지 공공성 관점에서 바람직한 발전공기업 통합 방안",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41ZnZueEltcFFRT1plTjVPcll1TDdEVGFMdl9HcThmcmhNNEJmTDg3M1pZbWpJMkdaN1FFU3NhRV9NN2szN05Lbk14S3c5ZDk4ZVRwS3JWZ1QxZGdLdWM2YVIzay1fbXN2WXdrMUNtbULSAXBBVV95cUxONWZ2bnhJbXBRUU9aZU41T3JZdUw3RFRhTHZfR3E4ZnJoTTRCZkw4NzNaWW1qSTJHWjdRRVNzYUVfTTdrMzdOS25NeEt3OWQ5OGVUcEtyVmdUMWRnS3VjNmFSM2stX21zdll3azFDbW1C?oc=5",
+   "source": "에너지플랫폼뉴스",
+   "date": "2026-12-06",
+   "tags": []
+  },
+  {
+   "title": "윤희신 태안군수, 농어촌 기본소득 신청 보류…발전공기업 통합본사 유치에 집중",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14dHg4SmFQS2xSeHBPWUJFTkowdXJERUtFTGpGc1N1S2YtSHl4eTFpeG8yVWVDUEpzUEZ4b09URmJoSUVQbTJJX0U4bm45TjExWHZQWXpaWS1sc0ZySGxtbGxB?oc=5",
+   "source": "시사매거진",
+   "date": "2026-12-06",
+   "tags": [
+    "태안"
+   ]
+  },
   {
    "title": "발전공기업 5사 한국발전 통합해도 2030년부터 적자 전환",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fUHNxQUw2a3k2S0pySHlTVTVHd3k3czdKX3g1MFhXanVPWnVjYVdwR0FVTTltMWNfdklaYkhLTlBpWmtpbXNNQk8xazc1Y2RZbWEyYnJRa0ZNc0ZKWHpTWVRSTU5ucE3SAWtBVV95cUxPbHRTZUd1emdzN0dVeF80S3RkNWlNczVmaFFUd0x1ZnVtQWs5b3dJX1UxMUlpOXVDaEM1bWFWbXJwT2pRVE5ZVHI5VUZ5TUQ4ZHBsNzBwUkRaNzVJbUZCdmltUHhjS1NVLXhTRQ?oc=5",
@@ -10,16 +49,16 @@
    "tags": []
   },
   {
-   "title": "원전 공론화 파행… 바늘 허리에 실 매려다, 꼬여버린 시간표",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Na2hQeVh1ZzlYZkxnVDZIX2ZYZFMyeFFUdklBQ2g1cmtpMHhnSWZONmxvQS1yRnduMlVza0c3b0FKM3laUjNoTklmSUxmQ0ZKVWdNcnM1bm5HOUpZejEwNUtGSUdVbFEwbXc?oc=5",
-   "source": "한겨레21",
+   "title": "[탄소중립과 혁신V] (14)재생에너지 100GW 시대, 전력망은 준비됐는가",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95VDdXZlQwWTNGRjhRTzRGRXFpUTVSbktvbWQydWE2a1RRd1o5b3d5d1B6cXVVeUw1N1JScWhyREFMcXpYRmZWOUhSMlpXTVFmOEthQmhuYTdueVJTOXU0dUh4Smh0Z9IBakFVX3lxTE52UUxXcF9MQXpJVTBDS2E2UzJ1LXlMRUUwY1I4emFaVFpuWnFnR0c3WWowc0JDclpTd1hXTUg4MUVLTFNMbm91WTRTYWtzSzhCR3pVZ19Jd3RIa3lRZVlWRUhwS0xFVmRLMVE?oc=5",
+   "source": "테크M",
    "date": "2026-12-04",
    "tags": []
   },
   {
-   "title": "[분석]발전공기업 5사, 3차 ESS수주 대전 ‘희비’...기대치와 과제는?",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kWThFU0ROWTE0ZFZ0NXJwYU1saUJuU1AtazlabXdzQmhkai12eDJieWFwSFp0TnlrRkp3YU1ab2g1bnhEN0VRbXNPaktldTI2alE3bGVZdHBhOGlrM0JTX0JEdw?oc=5",
-   "source": "엔트로피타임즈",
+   "title": "원전 공론화 파행… 바늘 허리에 실 매려다, 꼬여버린 시간표",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Na2hQeVh1ZzlYZkxnVDZIX2ZYZFMyeFFUdklBQ2g1cmtpMHhnSWZONmxvQS1yRnduMlVza0c3b0FKM3laUjNoTklmSUxmQ0ZKVWdNcnM1bm5HOUpZejEwNUtGSUdVbFEwbXc?oc=5",
+   "source": "한겨레21",
    "date": "2026-12-04",
    "tags": []
   },
@@ -41,44 +80,9 @@
    "tags": []
   },
   {
-   "title": "통합대상 발전공기업 투자계획 80%가 LNG…“좌초자산 위험”",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45Q2RiT1BBS0hYdGxzb21rU2VSRGtZY3pIWkVhTzhsUlFRTVRUaDBrUmhTajdDYjFEbHpyclEtUWYtai1SSTZOY2NNOEMwMnE4QTlDRUJ3emc3RWVFcGE5YnpR?oc=5",
-   "source": "뉴스;트리",
-   "date": "2026-12-03",
-   "tags": []
-  },
-  {
-   "title": "\"재생에너지 늘린다면서, 자금 계획 78% 가스발전\"",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pdnVwQV82RUVLVkJJeGlFQWRqbHFTdTByeVlOaFZSdTFfbGpvYzlzdGl5Ny1LR1FjMWhueHoxSzVQMVhsTFBRUVlWZG1nb3ZGUTN3d3pLNkRMMWtlWllTMk5lbXM2WjkzV2JIN3pmWld3d9IBckFVX3lxTE1pdnVwQV82RUVLVkJJeGlFQWRqbHFTdTByeVlOaFZSdTFfbGpvYzlzdGl5Ny1LR1FjMWhueHoxSzVQMVhsTFBRUVlWZG1nb3ZGUTN3d3pLNkRMMWtlWllTMk5lbXM2WjkzV2JIN3pmWld3dw?oc=5",
-   "source": "뉴스펭귄",
-   "date": "2026-12-03",
-   "tags": []
-  },
-  {
-   "title": "“LNG 집중 발전공기업 국내 설비투자 재검토해야”",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53dE40eE5xVENDZ05ZZGdnWDVBWWx3ZkpjdHlwWnVqdEtHa21ZcklZYk5Ra3drdHl1THBmSkFMTUtLd0pTMjRiUlZnMWw2TGdzZjBGWm9fYlJjZ1B3NEtPeVRpWEZKSDTSAWtBVV95cUxObTY4MzN2N2Fab0g2QkZTYWItVWJIenBKSzVUOWpZNGRET2tMU0dDTF80eEdWRHFSVW5rQm9hallHNlVMUFpzeUFSSmJwMGVGUWpQOHRTQ0d3dmRkcXMzcUJuUTN4WjRVaHNZWQ?oc=5",
-   "source": "인사이트에너지뉴스",
-   "date": "2026-12-03",
-   "tags": []
-  },
-  {
    "title": "여명자 부평구의원, 발전소 주변지역 지원금 8억 7,755만 원 편성에 주민 수요 반영 주문",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6aER1MUhwTEo5N2hPekhUcEkxUHdLazJpREstXzNhRzJLRGtyVnhveHZLc3AwU3NUZVo2Sk43by1zbGJvdU5uY3BTYXkxN29aNHBGcEo0LVlFQ1NCVjJR?oc=5",
    "source": "자치의정브리핑",
-   "date": "2026-12-02",
-   "tags": []
-  },
-  {
-   "title": "[심층분석] 닻 올린 ‘정의로운 전환 협의체...발전5사 통합·석탄 폐지 앞둔 4대 핵심 쟁점은",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWbDgwcHZDZDYyejdrNXlFc1J2U3l1eFhyQ0trTXBlSVNLaUdGb1ZWalM2eDNZZXBHNmRkZlIwZktscWpNaWJOYmdnd0U5SWhVa0M3d0pQZG5ZajQ0MDBlNlFOTEdXSWM?oc=5",
-   "source": "산경e뉴스",
-   "date": "2026-12-02",
-   "tags": []
-  },
-  {
-   "title": "\"석탄화력 폐지지역 정의로운 전환\" 토론회…특별법 시행령 논의 본격화",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41WWJQclQ2bGxkLTRqMXpVajJKUENZd3I3c2RaQ0F2RF9LbXp2MXgwV1lCV25LZTl2M1FRNk5lc25YSmtXNEh6emI1dmlIcDhzWUdLZE9WdkVLVG5uSUE?oc=5",
-   "source": "데일리환경",
    "date": "2026-12-02",
    "tags": []
   },
@@ -101,15 +105,6 @@
    ]
   },
   {
-   "title": "엄승용 시장 \"발전공기업 통합본사 최적지는 보령\"",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NENwaHNpRDNKQ01lYmNLbGVrODlRX04yNWZaUkpjeXdPZi1ORVZERkpkX3VPMG93VHNOWVNpMW9iRVVtamJyaE9kUjVMY1JlcmdhbGpMWlV5TjRmQjEwNEQ0T01nNWUxbUREaFQxek56dw?oc=5",
-   "source": "굿모닝충청",
-   "date": "2026-12-02",
-   "tags": [
-    "보령"
-   ]
-  },
-  {
    "title": "석탄발전 폐지 후 ‘고용 안정’, 노사정전 대화로 모색",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XZFA3TFgwSXMyRFF5T0NwdFUwM2gtQk15TEJQVVJ3anlYaVMyS1J6b1R6WjkxVE03T2NldnVFb3NXaGJnQWNWbm9wOEd2UDM0czJDNGZ0YUg4aTRuWV9OYlFiSzMwVTJob0hpakFn?oc=5",
    "source": "참여와혁신",
@@ -126,9 +121,9 @@
    ]
   },
   {
-   "title": "[초점] 석탄발전 폐지 앞두고 노사정 협의체 출범…고용 공백 어떻게 막나",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfS3loWXhhVW80ZlFna3FUMFpLRm1rUU05b0JBZFA5OVZPbGZOVHU3TWJnWlE3UnEyNnJEajQtMnJDLWJXandjVkhUbWwzc0VDbXNwOVdVRzNjVU5TZjYwRU1MQndxMzI0X19tcjlqRTEyQQ?oc=5",
-   "source": "에너지데일리",
+   "title": "서부발전, 석탄발전 폐지 앞둔 협력사 근로자 자격증 취득 지원",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EX0VhMThKNGlCSjlZX1locXVVUGxuTjQ1NnlSYVE1dm9JSGpTcWx5YlBFRHhQY3pBTlhDZzJEU1h1UDZLRDBjRjFOTnpEUQ?oc=5",
+   "source": "전자신문",
    "date": "2026-12-01",
    "tags": []
   },
@@ -140,16 +135,9 @@
    "tags": []
   },
   {
-   "title": "서부발전, 석탄화력 폐지 앞두고 협력사 근로자 직무 전환 지원",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16Mk9hWWNxU042UE1ZZ01lZEtkdXFnTGVmZ1JaRk1UNzg0OWNwZGQyNzZNQW5ZbGswWVpxZG5VYXZjQjF2aXIyLVJDd3FOdDFDRUJqUG1QWVTSAVRBVV95cUxNVnFsNEJYTzV5QjRqX2xubzdPTktOeGg1elNMRWktSllYSlFKNXVsMGluU1RWa0JJQVRjcGlCTnpYY2pxZlFLZ1RjWlpmT3lrMjUzUzQ?oc=5",
-   "source": "세계일보",
-   "date": "2026-12-01",
-   "tags": []
-  },
-  {
-   "title": "두산에너빌리티, 고양창릉복합발전소에 500MW LNG복합발전 건설",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xQTZBS2hGRlFsQzhrTENtX0tiOERBVlNuYkQwQ0tjazdvNTRtZ3Zrdm1IYmhLd3pOY0RZeDF2Wks0a0RYa1NVLTFrMzRPeXFfZVprd19LM1lGMkRRMG5QcVlhbERuLWdEdVHSAW5BVV95cUxPT25QV09EZVp0MTc2SkgxWFFOZ0o1bC04SzJjelZMdVJtelEweldGdWR3M1p3eUcxb0NrM1FNVk1uMDM3WWJvRE13YzNoa1JkamYwQmRuTHEyNFdvMlA0Ti14dG5YWjR3Nl81aWRVdw?oc=5",
-   "source": "가스신문",
+   "title": "석탄발전소 폐지 앞두고 노사정 협의체…고용·직무전환 논의",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XM3NQX0U4RUgzWjR3VFY1b181SERQbzhoWFpvZFVuRVlUODRrMXdBZlNrMV9mZzdDd1FUejJLeWxZeW1xVmpDS0NXWnRmZ3pzVk9hZHFucGJDTDVHOHpsWW9uaklnZw?oc=5",
+   "source": "비건뉴스",
    "date": "2026-12-01",
    "tags": []
   },
@@ -168,13 +156,6 @@
    "tags": []
   },
   {
-   "title": "무산된 원전 공론화 토론회 [포토IN]",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95UUNBcExQU2FiOHU3M3BLQTVfY2hqbFU1VmF0REp3ZHRvcDFNNmx3WTNaMVg0SzNUTERzbXVIR0FzRDJtTnhXNnBEYWF5QXM4Z2pfMkRiWmdNcG51RVdvWnQzYkstUDVJUFE?oc=5",
-   "source": "시사IN",
-   "date": "2026-11-30",
-   "tags": []
-  },
-  {
    "title": "석탄발전 폐지 앞두고 노사정 대화 본격화…정의로운 전환 협의체 출범",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UTUgydnM5RW5TUUhwTEZPeGhGMm5RSWNSa05RSlJ0REJGdFVrYnRCaml5NGx5R2Q4SllIdEF3NUxXMDNxMl9TdkdBWFFrczR2aXQ3U0prWHk1aUUyVFl6Y3B4RU9NUW9aaU4zctIBcEFVX3lxTE0wN3kyWDM5VkxfNTVjUGhyRkVJR2s0RU04Mnh6aHljcjBGbW5DajlHdUpEUERreGhNMGhWU0IyV0RjVEZOckNhcG5VVWpDMUFBY2h0Q2RHYU16dFpYT3FiUmp5TlJQdm52QWpaRG1SZ3Y?oc=5",
    "source": "전기신문",
@@ -189,6 +170,29 @@
    "tags": [
     "인천"
    ]
+  },
+  {
+   "title": "많은 논란 제주 LNG발전소 건설, 최종절차 돌입...결론은?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MWU1mNHkzNmwzOWlzVE01M0dWeEY2T0YzVzM5bmpPamZvNU9IVDEtNWVhakFUX3NkMGFHbGxFRlFHNEsxYzVoNUQ4LVlMVW9acmhaeXRTbUpPOXdlN1pwclR3MTNkeWJGV3FZeTFPRnJkZHM?oc=5",
+   "source": "헤드라인제주",
+   "date": "2026-11-26",
+   "tags": [
+    "제주"
+   ]
+  },
+  {
+   "title": "전력수급기본계획을 위한 원전 공론화위원회 공개토론회",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OMmtmQ3FzeUVEY25Tb1ZWNm1MT2I0RjdVdXZjZW56X3Z1dmVid1RQb3h6WG9sQUZEYjBLUDRmWUd6TXFCUUdZdXZycEFSZ0FWb3B3UTRCbnhLNWRKMWQ3bA?oc=5",
+   "source": "뉴시스",
+   "date": "2026-11-25",
+   "tags": []
+  },
+  {
+   "title": "원전 공론화 첫 공개행사, 토론 대신 설명회...전력수급 해법 시각차",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56aXFoT2ZLOWpfTkxSend6RW9tT3lLek9SSmFTcno4SnZyWWcwVkN4UmdQZEJMOEdrTHhTYk5xRUJTcmlnS3pKTFliXzg0UHdpX29IVHZ2UEVoSmxrLTFOZjVXN3VxUXc?oc=5",
+   "source": "M이코노미뉴스",
+   "date": "2026-11-25",
+   "tags": []
   }
  ]
 }
