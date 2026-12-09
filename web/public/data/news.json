@@ -1,36 +1,85 @@
 {
- "updatedAt": "2026-12-08 16:20",
+ "updatedAt": "2026-12-09 15:16",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
   {
-   "title": "석탄화력 폐지 충격 막는다… 충남도·4개 시군·발전 3사, 100억 기금 조성",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43SG5XNDh4ZzE4SzVOVFYwaVFWM25jZUJyelNUTjFjWHZ1S01SaXNSVGwzTjBCczF6MXpUUzd0RENDblFqTVdKZk55Zm8zTGYtMXp6eWh3RWt2WlQ3U1BaTEVSZ1IwWnVZSzRV?oc=5",
-   "source": "현대경제",
+   "title": "원전 확대 전문위원 공론화 복귀…11일 시민참여 숙의 파행 피해",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00ZEtiakJpUHRSSlFjcVRLV0dYY1VlRkNzVlZsRDBuLWlKdmRXQkdjTktrc3hzMXEycXpOclQ5V0xzNmEtT09mZWZ3VFpEMlZiaDNRei1mUWJmci1FM2c?oc=5",
+   "source": "기후에너지데이터뱅크",
+   "date": "2026-12-09",
+   "tags": []
+  },
+  {
+   "title": "음성군, 2026년 발전소주변지역 지원사업 우수사례 선정 쾌거",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91ejFhbVlvQnFFVmI1OWRqak1BSFBnWVZ5RkIyckFmOHgxM1Y2OVlIcXFOd3ZyOTlJYWRmTnYxUFpRMXNTaWkydkFhYi1pZmoycEhNMkJSSUhfUXR3YXpXa0ZwN0VHbkxGUXotTHJR?oc=5",
+   "source": "충청투데이",
+   "date": "2026-12-09",
+   "tags": []
+  },
+  {
+   "title": "음성군, 발전소주변지역 지원사업 우수사례 선정",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rdzFnWjltZlRObXlVMGNOLTR5WmlkdlU1Z092V21BaV9GUXhnT0ZKSTVFWExMelI3YUprcUphLWs1M2dxS0wzTlRCV0RYR1QyWnlPV3N5Z2ZQcjdtM2pjbGZDTndjZ0tVWnc?oc=5",
+   "source": "충청매일",
+   "date": "2026-12-09",
+   "tags": []
+  },
+  {
+   "title": "원전 공론화 파행 일단락…원전 확대 측 전문위원 복귀",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RTXRxbkJnUEdZYjlvNW9aR0I0akZ0dmtBYm1kZTBlckFkX3U0aFVwRTIzV0dGRkRaNDBLZnpmUWQtLUN1cDJPbzh0OTlfQzF2cUhvcjc2YXNkQXPSAWBBVV95cUxPeGVaNmp2WEx6bE9zX1I1ZHo1eVhFTVRUR2FfYlpUZnNfNnZISmZCdTVzSlJGM2NzQ2NQVGp6MVc1NUFCX00zUmhyQ1lFa3dEMWpZbC1PeUNxRjdkemh5Sm0?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-09",
+   "tags": []
+  },
+  {
+   "title": "'주민 손으로 일군 태양광 수익 모델'…음성군 우수사례",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQejdvUzA0V3RsVF8wRUs1U3NqYzRQdGZCLURRTy0wZUc3YjFDaWFUYUZ3cXM2OFIySWlzZFZKSW1pWUhna1dVQ3BVSW5zbnpIUEhrcjA2cTkwVXU0NzhPM9IBeEFVX3lxTE5jYmZtbFY5NURlTlZMWFhhT0k1VFAwXzhmUnUxTG80X1FCTC1MbzZNNkdCWWZRa2FMZm1MeGIzNWF6UXNJaDE2Vk43bmJ3SUdCWWx3RXlTM3pCMFI5SjQ3bTN1U2JDWktETnoyV185MlJJTUtqQXZPWQ?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-09",
+   "tags": []
+  },
+  {
+   "title": "석탄발전소 문 닫는 충남… 일자리 기금 100억 조성",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XWnBRMk1TZUZ5VzVtS1FUSUh0c2JZR2ZoRWRyOTJLZjZjV1VBZklXOUFkelhHRGRMcEh0akY0YUNTNGtTLWFGZnB1U0V3Qk9Ua2dRRWNpRXVyT1FJenp3aGRJeFJHYkZyc0VOWTJZVVRHNWJRaUHSAWZBVV95cUxOYkVSZ1lVV2V4c1ZPNEpZT2dGSDdfQUNlZkpPT0xZaFAzN3RMcHB6dHFmU0tlaVlpYXdHOWNlSlptOGpVX3BxVjFGSUVHV0RGa1dkWmw0LUhrdnRsdmQtRnBZeU9Ddmc?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-09",
+   "tags": []
+  },
+  {
+   "title": "정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0NyVHFNaDkyVHRFS2lhN1p0MHQwWFl6XzUybUJpZl9ieTZkaUhpejIwVS0yMzJuVWtCblBJU1dKLUVoZjRDeHBnRXl3aW9HYVBSQXdjRlZGLURVS3JoZDFkN0E2ODJuR3QzQTF6cTV6OVpndEJuQUpXSHRqOWs3aFE0ZkxXdk1tYVl0REE0bw?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-09",
+   "tags": [
+    "평택"
+   ]
+  },
+  {
+   "title": "석탄발전소 폐지지역 특별지구 지정…정부, 일자리·지역경제 살리기 나선다",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05NFRFS1daTXFfRGx1VTkybkVLWjZQdlFDZmM2MlBwdXlvWFZJTi15TGtwUXhObnoxWkFhUk54V2dUOW90b25FUF81Q2hsSG02bl85ZDB2VDQ4SEt6ck82ajlMVktMd3M?oc=5",
+   "source": "강원도민일보",
    "date": "2026-12-08",
    "tags": []
   },
   {
-   "title": "보령시, 정의로운 전환 기금 100억원 조성 협약…석탄화력 폐지 대응",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1QVUNhUFR0c3YxMmJvRWhOODM3bGpvOWp2d1ZLZ1RWd01KTmRYUHlodm5rVlFHSlJ3WmlaOTNxVnIyREZtZWc?oc=5",
-   "source": "뉴스충청인",
+   "title": "[최혁준 서부발전 공주건설본부장] 공주천연가스발전소, 연료전환 발전소 건설경험 ‘계승·고도화’ 이룬다",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNV3dnaklJS2V4VkhXWjA3RnFhUzJYeXUtVlQxamZtRFdlejc4aFMzLUw4M3pfdFJCUDNCcEJQT3dHTG0tSFF2YjdRTURnSVhCc3gxSVo0RU5aOVpUbmY5U3c5em5wUQ?oc=5",
+   "source": "일렉트릭파워",
    "date": "2026-12-08",
    "tags": [
-    "보령"
+    "공주천연가스"
    ]
   },
   {
-   "title": "보령시, 석탄발전 전환기금 10억 분담",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KREhvSFc3X3VJU282RENwUFFIOFZCMks3Nno0TWFzaHJVZFhsNHV4Ql9weFJEOUtna290OXFRS1ZKdXJGUDFrS1NscGJLYzhtUXhJUHhEVGdSRHpNdXpkaGJrTy1lWXJNcEZyOE1FY2h3UQ?oc=5",
-   "source": "투데이충남",
+   "title": "내년 석탄화력발전소 7기 폐지…일자리 위기지역 '특구' 지정",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mVmdVaFRPQTZMUlYzWm1fbzRCcXZPTDZ5cFJYcEpGTzNtTTNfWHp0LXE1Mlo3Z2I2bU5IaHRma3Jia3FOU01hdVlCaWRmUE04cHFtQmd0d0xxZEhDZVctWdIBeEFVX3lxTE9EeE5MNXRNYXlkdUphWllHNmJ4TTBOalN3cVE2eE4wbS0wOGZVM3A3T2ZOWHg1X0hDWkljZ3NLUTdoVHRjRWNXbUh2UTc3Yk5GZnc3SEpwWUFVb2xaSFdhQ3RBZ05IMEJRZ2tJM1YxUllnTUp4WDVaaw?oc=5",
+   "source": "뉴시스",
    "date": "2026-12-08",
-   "tags": [
-    "보령"
-   ]
+   "tags": []
   },
   {
-   "title": "석탄발전 폐지지역 지원금… 충남, 4년동안 100억 추가조성",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RZW1aVkhKTk9Fd3FWUldqbVdfTDJJTmpYNThfS24xMUJJelhpcnJMcFpFUHpYWmtCS0EtT3BacnJ2VUxiYVdhZEU4T0pUZ3BF?oc=5",
-   "source": "문화일보",
+   "title": "[단독] 원전 확대 측 복귀 결정… ‘반쪽’ 공론화 가까스로 정상화",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oVkRaNkNrMndOWW9EMmlGV3JKOEdaQVUwMDZZNG1ZM2ZUM0l2Ml92LWtDeGpYamRUczJ2V1VIWldqay1DaDZWTVgxMlNCRDh2N1l5clV3RkPSAVRBVV95cUxOYWJVWHJ6Q0ltZ3ZHb0RNYm95dVFmZDQ0RFRUU0NKVEFnRUR5UHQ0ZnhPWlVlZ1NYelBLMVRUSzE0Z1FDV3ZtbG4tcjJvOXhXaHJTNzI?oc=5",
+   "source": "세계일보",
    "date": "2026-12-08",
    "tags": []
   },
@@ -43,15 +92,15 @@
   },
   {
    "title": "동서발전, 발전공기업 통합 앞두고 잠재 리스크 선제 대응 나서",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RcmNJODNycDlrYTZYbXdTcFRjQ1lfWVBEcDRDa192YkVfZlVhV0IyczY3ckFuQ1NMWGp3STk2d1YxLVREblM3MlFMbkJ6WS1YTUhOX2hCSW5mZHVQRndiR9IBeEFVX3lxTE1HTXRyOE1BTDNFZmFDdVZ4aVB6Qm1iV0ZtclM2WmllTnNCcG1YUVRKN3Jyc1h4S1FiUXdLOFVUTFE5QWtCMmdsdnBKbXFnQThqemxGanZmWVo1TTQtQk5wRHlySzBlZmZVUk9MMGtLMzg2WlJpTGpJQQ?oc=5",
-   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtRmgzT2NzbFIyOHpNR19EaDlqUlozdmJxbXBNMGppWHdaSVEwQkloLW1BdWpIcDVxbnhEdjNQTGxzRXBNRDdRT25ZdVhhQXh1ZEg0WUVrUVNzdw?oc=5",
+   "source": "파이낸셜뉴스",
    "date": "2026-12-08",
    "tags": []
   },
   {
-   "title": "충남도, 석탄화력발전소 폐지지역 지원 위해 ‘정의로운 전환기금’ 추가 조성",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xc1A1NmdrOTZYZHhsQmlLRWhhdUtGQTdDVXVqMlZ6Nm5nRWdwR1VURmpWT1dGTkRYWHl4cFVvQXJIdVBKRFBWYlJnQ0V0eXB1R01GX3ZvaWFuT09RRnZsdg?oc=5",
-   "source": "미래세종일보",
+   "title": "지방공기업에도 재생에너지 보급목표 부여 논의",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sb1JnaVB6N3F3MnNVVThxd245M0JndVRoTmRHdXh0OVlmaGJUNVZwSml5cE9LS3dFVWJSbmVLTEoza1dDa3N6SHFxSTlNNmN4bTM0RGRVTzYzTl9sZDJIRzhpbmlsRWfSAWtBVV95cUxNbXBFNDhGbHF4eklXbW00RnJFR2RYbElpM2w1Q2pSMThzTDFsdGtpaUkzVFowTXVKNVJ2RUNneXhrNm9VdUxlUlBMS3hZTHppUWRlYXVmSDVtS0tzS0d4S01XSGt4djNKLXhVdw?oc=5",
+   "source": "이투뉴스",
    "date": "2026-12-08",
    "tags": []
   },
@@ -70,9 +119,16 @@
    "tags": []
   },
   {
-   "title": "[포토뉴스]“발전공기업, 그린워싱 광고 멈춰라”",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bDA1WnNhREtyOWhKVXN6NjREbXN0VE5qRkpid3NwaUpydlZTMWs1NU9fN1lXVWhjbm9uY3Y0UjRtb184MndIUTVkZk9LbW1jeHVMY3N0ZFR0QdIBX0FVX3lxTE5VRzZ4Z0QyUWdzVGhVV3pjd21aUElIdlJsVG9ibmZIY2JvbmYyWlhnYWtiTVFDcVpWLWI2N25PNHRNWUh3NGlsekh4eWRJa2R2ZHNFN3A1djJibWhFd0Rn?oc=5",
+   "title": "“발전공기업, 그린워싱 광고 멈춰라”",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bDA1WnNhREtyOWhKVXN6NjREbXN0VE5qRkpid3NwaUpydlZTMWs1NU9fN1lXVWhjbm9uY3Y0UjRtb184MndIUTVkZk9LbW1jeHVMY3N0ZFR0QQ?oc=5",
    "source": "경향신문",
+   "date": "2026-12-07",
+   "tags": []
+  },
+  {
+   "title": "충남도, 석탄화력발전소 폐지지역 지원 기금 추가 조성",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwOGpLMTBSWjc0VmtnUng4NzNmT1U0aEo4U21CYW5NcER1SXBpQmNrdF8wZHNTTjV2NXZiRFgwSFg2RTYycUNtVzBYSE5IRDRMRHZrLURCeDlFTWlSXzM3azhPSnNibmR2cjJqWEF1c1N2WUU?oc=5",
+   "source": "충남일보",
    "date": "2026-12-07",
    "tags": []
   },
@@ -80,13 +136,6 @@
    "title": "“발전공기업 가스발전 광고는 그린워싱”…시민환경단체, 공정위 신고",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aNEdRRXZvQUlFUWVLeVhZQzZINE1ELWppcTRRYl9EbE5YU3VvelVyUS0yWk0yeGdUSkRRbENncXJSYjRjMzg1LWJJeDJjYzlLTDBfVVdqMWoxeFZBUzU2a01mcl9EempLYmkyatIBcEFVX3lxTE9CcHppOExQc0JDdXJJOFR6NjBDR1hEYklkSUxZYkx4NmxhYlEtX3BWOERRakxwZGc5TExlcmNzQ0JnOHpDcllIVFJhamNSMUZUckJEMkotR3Z2dnhOQ0piQl96ZGVNQklaMGhNMl9IRVE?oc=5",
    "source": "전기신문",
-   "date": "2026-12-07",
-   "tags": []
-  },
-  {
-   "title": "“주거단지 89m 앞 500MW 발전소, 결정은 정당했나”…주민대책위 공익감사 촉구 > 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5QbXNRd1pybS1WSDYzOFlkQnZEV25teEozMWJvLVd5SlRxeF9venJybWxKSE8wWmhjaEF2bk1PUUZTdEE?oc=5",
-   "source": "천안신문",
    "date": "2026-12-07",
    "tags": []
   },
@@ -105,22 +154,6 @@
    "tags": []
   },
   {
-   "title": "윤희신 태안군수, 농어촌 기본소득 신청 보류…발전공기업 통합본사 유치에 집중",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14dHg4SmFQS2xSeHBPWUJFTkowdXJERUtFTGpGc1N1S2YtSHl4eTFpeG8yVWVDUEpzUEZ4b09URmJoSUVQbTJJX0U4bm45TjExWHZQWXpaWS1sc0ZySGxtbGxB?oc=5",
-   "source": "시사매거진",
-   "date": "2026-12-06",
-   "tags": [
-    "태안"
-   ]
-  },
-  {
-   "title": "[탄소중립과 혁신V] (14)재생에너지 100GW 시대, 전력망은 준비됐는가",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95VDdXZlQwWTNGRjhRTzRGRXFpUTVSbktvbWQydWE2a1RRd1o5b3d5d1B6cXVVeUw1N1JScWhyREFMcXpYRmZWOUhSMlpXTVFmOEthQmhuYTdueVJTOXU0dUh4Smh0Z9IBakFVX3lxTE52UUxXcF9MQXpJVTBDS2E2UzJ1LXlMRUUwY1I4emFaVFpuWnFnR0c3WWowc0JDclpTd1hXTUg4MUVLTFNMbm91WTRTYWtzSzhCR3pVZ19Jd3RIa3lRZVlWRUhwS0xFVmRLMVE?oc=5",
-   "source": "테크M",
-   "date": "2026-12-04",
-   "tags": []
-  },
-  {
    "title": "원전 공론화 파행… 바늘 허리에 실 매려다, 꼬여버린 시간표",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Na2hQeVh1ZzlYZkxnVDZIX2ZYZFMyeFFUdklBQ2g1cmtpMHhnSWZONmxvQS1yRnduMlVza0c3b0FKM3laUjNoTklmSUxmQ0ZKVWdNcnM1bm5HOUpZejEwNUtGSUdVbFEwbXc?oc=5",
    "source": "한겨레21",
@@ -128,38 +161,12 @@
    "tags": []
   },
   {
-   "title": "영동양수건설소, 2027년도 지역지원 공모사업 심의",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vN09wVXRUbjJSYW55QmNFR1B2TlkwQ1VRVGhDQ2ZKRnByRmxDaHNzWmN1NWdtbmlTcU5NQ01jNGQyTUpXejd3NGVpQkh6SVljVE9ZcXJRem1peUhWazk3M19ZSExqZVYzVVE?oc=5",
-   "source": "금강일보",
-   "date": "2026-12-03",
+   "title": "‘제주 에너지 전문가’가 발전소 건설 작심 비판하는 까닭",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWJ2VVFqcXY3SW9va3h2YV9MbzB3aE9ycFJqSGthZXBhTzhuemlXU1h3SWZhYjlYU01sa2lHUHlrTWtGTGdjNTkxdFNaNFJtSFk2dXBMcjBNcFZkdGh4UURHTTNRNjYtUmZzNWNZNUlhWWlDTkhHZDdVS1l5bDQzRDMyV3lCbWs?oc=5",
+   "source": "비즈한국",
+   "date": "2026-12-01",
    "tags": [
-    "영동양수",
-    "영동"
-   ]
-  },
-  {
-   "title": "여명자 부평구의원, 발전소 주변지역 지원금 8억 7,755만 원 편성에 주민 수요 반영 주문",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6aER1MUhwTEo5N2hPekhUcEkxUHdLazJpREstXzNhRzJLRGtyVnhveHZLc3AwU3NUZVo2Sk43by1zbGJvdU5uY3BTYXkxN29aNHBGcEo0LVlFQ1NCVjJR?oc=5",
-   "source": "자치의정브리핑",
-   "date": "2026-12-02",
-   "tags": []
-  },
-  {
-   "title": "나태준 현대엔지니어링 신임 대표, 충남 당진 LNG 자가발전소 건설 현장 방문",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHalEzTVFYZGJIY0V4dTFnNWpYLVlJSG9KTC0zNi13cGwwZUZ1cDlCNUstbVpiN01RLTUydWtNOG1Ta2ltclZ6ZG50cU0yYm1YU2FjY21qdHFXMkt5X0pRTk5yNnF5aDhBcm44RHhGV2RjZw?oc=5",
-   "source": "오피니언뉴스",
-   "date": "2026-12-02",
-   "tags": [
-    "당진"
-   ]
-  },
-  {
-   "title": "나태준 현대엔지니어링 신임대표 첫 행보로 충남 당진 LNG 발전소 현장 점검",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IeWJpOENRREFhRkxxcjBwSlRIaVhROW55R0FOVU1oZG1aeDREMjJhTmhnY3hFdVVjZ2Vvek1ycUFLcUQxYThKdXlTZTZ2cVhiUENfT2RXU3k?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-02",
-   "tags": [
-    "당진"
+    "제주"
    ]
   },
   {
@@ -170,15 +177,6 @@
    "tags": []
   },
   {
-   "title": "남동구 위드인천에너지, 남촌도림동 학생들의 꿈에 희망 보탰다",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52VERqT1AtNWZjQ2VCVDdaV1I1TmlFMVhmVFF2MnAwblo0cW5MMFZzc2FJQkNjcVNnRUxjcGc0cWlfcG5pRTZUa2VyVU8?oc=5",
-   "source": "시사일보",
-   "date": "2026-11-30",
-   "tags": [
-    "인천"
-   ]
-  },
-  {
    "title": "많은 논란 제주 LNG발전소 건설, 최종절차 돌입...결론은?",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MWU1mNHkzNmwzOWlzVE01M0dWeEY2T0YzVzM5bmpPamZvNU9IVDEtNWVhakFUX3NkMGFHbGxFRlFHNEsxYzVoNUQ4LVlMVW9acmhaeXRTbUpPOXdlN1pwclR3MTNkeWJGV3FZeTFPRnJkZHM?oc=5",
    "source": "헤드라인제주",
@@ -186,13 +184,6 @@
    "tags": [
     "제주"
    ]
-  },
-  {
-   "title": "원전 공론화, 확대·감축 측 없이 중립 전문위원 공개설명회 개최",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1UFN5WG9pVDNicnZxOW5ybHBuVjAtVVZ3dlZNZVpGay1XTG94Z1ZYZndLWTZmUVQ5bmRGVWZuU1YxcEp4UkpkVzlvajFKcGlCOXFuX1J4NzdISXE4eERFOW94WQ?oc=5",
-   "source": "환경포커스",
-   "date": "2026-11-26",
-   "tags": []
   }
  ]
 }
