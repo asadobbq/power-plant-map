@@ -146,7 +146,9 @@ export default function DetailPanel({ plant, links, news, plantsById, generatedA
       </div>
 
       {plant.precision !== 'exact' && plant.lat != null && (
-        <div className="notice">위치는 시군구 중심점 기준 근사값입니다</div>
+        <div className="notice">
+          위치는 {plant.precision === 'emd' ? '읍·면·동' : '시군구'} 중심점 기준 근사값입니다
+        </div>
       )}
       {plant.mwEstimated && (
         <div className="notice">용량은 대체 대상 호기 합계 기준 추정치입니다 (전기본 확정 용량 확인 필요)</div>

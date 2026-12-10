@@ -50,7 +50,7 @@ export default function InfoModal({ generatedAt, onClose }: Props) {
             <b>발전량·이용률</b> — EPSIS 발전실적
           </li>
           <li>
-            <b>행정경계(근사 좌표 폴백)</b> — 통계청 시군구 경계(2013)
+            <b>행정경계(근사 좌표 폴백)</b> — 통계청 읍면동·시군구 경계(2013)
           </li>
         </ul>
 

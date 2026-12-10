@@ -10,6 +10,7 @@ import OverseasMap from './components/OverseasMap'
 import InfoModal from './components/InfoModal'
 import AiChat from './components/AiChat'
 import { track } from './analytics'
+import { filterBySearch } from './search'
 
 export type PanelTab = 'list' | 'benefit' | 'news' | 'overseas' | 'jobs'
 
@@ -285,15 +286,16 @@ export default function App() {
 
   const visible = useMemo(() => {
     if (!data) return []
-    const q = search.trim()
-    return data.plants.filter(p => {
+    // 이름으로 찾을 때는 10MW 미만도 보여준다(예: '한경풍력' → 4.5MW 한경1풍력이 숨겨져 '없다'로 보이던 문제)
+    const searching = search.trim().length > 0
+    const base = data.plants.filter(p => {
       if (!fuels.has(p.fuelCat)) return false
       if (!companies.has(p.companyGroup)) return false
       if (!statuses.has(statusGroup(p))) return false
-      if (!showSmall && p.totalMw < 10 && statusGroup(p) === '운영중') return false
-      if (q && !(p.name.includes(q) || p.address.includes(q) || p.company.includes(q))) return false
+      if (!searching && !showSmall && p.totalMw < 10 && statusGroup(p) === '운영중') return false
       return true
     })
+    return filterBySearch(base, search)
   }, [data, fuels, companies, statuses, showSmall, search])
 
   const selected = useMemo(

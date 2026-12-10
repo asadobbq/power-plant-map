@@ -5,6 +5,7 @@
   raw/epsis_detail_2024.txt  EPSIS 발전기 세부내역(POST selectEkfaFclDtlGrid.do, srchDate=2024)
   raw/wri_kor.json           WRI Global Power Plant Database v1.3 한국분 (CC BY 4.0)
   raw/municipalities.json    시군구 경계(southkorea-maps, KOSTAT 2013) — 폴백 좌표용
+  raw/emd.json               읍면동 경계(동일 출처) — 주소에 읍·면·동이 있으면 시군구보다 먼저 쓰는 폴백 좌표
   curated/plan11.json        11차 전력수급기본계획 폐지·대체·신규 (검증 리서치 기반 큐레이션)
 """
 import json, re, sys
@@ -57,7 +58,14 @@ EXTRA_COORDS = {
     "제주내연": (33.523, 126.573),
     "남제주": (33.2358, 126.343),  # 남부 남제주빛드림본부 안덕면
     "남제주복합": (33.2358, 126.343),
-    "영동": (37.75, 129.03),  # 남동 영동에코발전본부 강릉 강동면
+    # 영동: 종전 (37.75, 129.03)은 해안에서 약 4km 바다 쪽 — OSM 발전소 부지 중심으로 정정(2026-12)
+    "영동": (37.7392, 128.9796),  # 남동 영동에코발전본부 강릉 강동면 안인진리
+    # 2026-12 읍면동 근사 → 부지 좌표. 대형 석탄·원전은 발주법 5km 주변지역 판정(/zone/ 페이지)에
+    # 직접 쓰이므로 근사 좌표로 두지 않는다. 출처: © OpenStreetMap contributors(ODbL) power=plant 부지 중심
+    "강릉안인": (37.7325, 128.9788),  # 강릉에코파워 강동면 안인리
+    "고성": (34.9045, 128.1259),  # 고성그린파워(고성하이) 하이면 덕호리
+    # 신한울 1·2: 한울원자력본부 같은 부지 — 신한울#3·4(plan11 coordsFrom '한울')와 같은 기준
+    "신한울": (37.0931, 129.383),
 }
 
 SIDO_NORM = {"강원도": "강원", "경기도": "경기", "충청남도": "충남", "충청북도": "충북",
@@ -84,6 +92,11 @@ BASE_FIX = {
 ADDR_FIX = {
     "여주군": "여주시",  # 2013-09 여주시 승격 — 경계 데이터도 '여주시'(31280)
     "보령군": "보령시",  # 1995-01 보령시 통합 — EPSIS 일부 소수력 주소 오기(보령화력소수력)
+    # 시도 표기 오기 — 그대로 두면 시군구를 못 찾아 지도에서 빠짐(좌표 없음)
+    "충북 봉화군": "경북 봉화군",
+    "전북 나주시": "전남 나주시",
+    "전주 완주군": "전북 완주군",
+    "인천시 옹진군": "인천 옹진군",
 }
 
 
@@ -160,7 +173,7 @@ def parse_units():
 
 
 def company_group(c):
-    for key, g in (("한국수력원자력", "한수원"), ("남동발전", "남동발전"), ("중부발전", "중부발전"),
+    for key, g in (("한국수력원자력", "한수원"), ("한수원", "한수원"), ("남동발전", "남동발전"), ("중부발전", "중부발전"),
                    ("서부발전", "서부발전"), ("남부발전", "남부발전"), ("동서발전", "동서발전"),
                    ("지역난방", "지역난방공사"), ("수자원공사", "수자원공사"), ("수력원자력", "한수원")):
         if key in c:
@@ -279,16 +292,90 @@ def build_muni_centroids():
         lng = sum(p[0] for p in pts) / len(pts)
         lat = sum(p[1] for p in pts) / len(pts)
         cent[(code[:2], name)] = (round(lat, 4), round(lng, 4))
+        MUNI_CODES[(code[:2], name)].append(code)
+    build_emd_centroids()
     return cent
 
 
-def region_coords(region, cent):
-    """'경북 구미시' 같은 문자열 → 시군구 중심점"""
-    sido, cands = addr_keys(region)
+CODE_SIDO = {v: k for k, v in SIDO_CODE.items()}
+MUNI_CODES = defaultdict(list)   # (시도코드, 시군구명) -> [시군구코드]
+EMD_CENT = {}                     # (시군구코드, 읍면동명) -> (lat, lng)
+
+
+def _poly_centroid(ring):
+    """면적가중 중심(shoelace). 퇴화 폴리곤이면 꼭짓점 평균."""
+    a = cx = cy = 0.0
+    for (x0, y0), (x1, y1) in zip(ring, ring[1:] + ring[:1]):
+        c = x0 * y1 - x1 * y0
+        a += c
+        cx += (x0 + x1) * c
+        cy += (y0 + y1) * c
+    if abs(a) < 1e-12:
+        return (sum(p[1] for p in ring) / len(ring), sum(p[0] for p in ring) / len(ring))
+    return (cy / (3 * a), cx / (3 * a))
+
+
+def build_emd_centroids():
+    """읍면동 경계 → 중심점. 섬이 여럿인 읍면은 가장 큰 폴리곤 기준."""
+    path = HERE / "raw" / "emd.json"
+    if not path.exists():
+        return
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for f in d["features"]:
+        geom = f["geometry"]
+        polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+        rings = [poly[0] for poly in polys if poly and len(poly[0]) >= 3]
+        if not rings:
+            continue
+        def area(r):
+            return abs(sum(x0 * y1 - x1 * y0 for (x0, y0), (x1, y1) in zip(r, r[1:] + r[:1])))
+        lat, lng = _poly_centroid(max(rings, key=area))
+        code = f["properties"]["code"]
+        EMD_CENT[(code[:5], f["properties"]["name"])] = (round(lat, 4), round(lng, 4))
+
+
+def _muni_codes(pref, cands):
+    """lookup_centroid와 같은 규칙(정확 일치 → 전방일치)으로 시군구 코드 목록"""
+    for c in cands:
+        if (pref, c) in MUNI_CODES:
+            return MUNI_CODES[(pref, c)]
+    for c in cands:
+        hits = [code for (p, n), codes in MUNI_CODES.items() if p == pref and n.startswith(c) for code in codes]
+        if hits:
+            return hits
+    return []
+
+
+def locate(addr, cent):
+    """주소 → ((lat, lng), precision, 시도). 읍면동 중심 → 시군구 중심 순서.
+    시도가 빠졌거나 틀렸고(예: '제주시 애월읍 …') 경계 데이터상 시도가 다른 경우(2023 대구 편입 군위군)는
+    전국에서 이름이 하나뿐인 시군구일 때만 그 시군구로 본다."""
+    sido, cands = addr_keys(addr)
     pref = SIDO_CODE.get(sido or "")
-    if not pref:
-        return None
-    return lookup_centroid(pref, cands, cent)
+    codes = _muni_codes(pref, cands) if pref else []
+    if not codes:
+        for tok in (addr or "").split()[:3]:
+            hits = [k for k in MUNI_CODES if k[1] == tok]
+            if len(hits) == 1:
+                pref, cands, codes = hits[0][0], [tok], MUNI_CODES[hits[0]]
+                if not SIDO_CODE.get(sido or ""):
+                    sido = CODE_SIDO[pref]
+                break
+    if not codes:
+        return None, None, sido
+    for tok in re.split(r"[\s,()·]+", addr or ""):
+        if re.search(r"(읍|면|동|가)$", tok) and not re.search(r"(로|길)$", tok):
+            for code in codes:
+                if (code, tok) in EMD_CENT:
+                    return EMD_CENT[(code, tok)], "emd", sido
+    got = lookup_centroid(pref, cands, cent)
+    return (got, "sigungu", sido) if got else (None, None, sido)
+
+
+def region_coords(region, cent):
+    """'경북 구미시' 같은 문자열 → 읍면동/시군구 중심점"""
+    latlng, _, _ = locate(region, cent)
+    return latlng
 
 
 def main():
@@ -327,12 +414,7 @@ def main():
         if base in coords:
             latlng, prec = coords[base], "exact"
         else:
-            pref = SIDO_CODE.get(sido)
-            if pref:
-                _, cands = addr_keys(addr)
-                got = lookup_centroid(pref, cands, cent)
-                if got:
-                    latlng, prec = got, "sigungu"
+            latlng, prec, _ = locate(addr, cent)
         stats["coord_" + (prec or "none")] += 1
 
         # 호기 정리 + 전기본 결합
@@ -386,8 +468,7 @@ def main():
         elif nb["region"].startswith("부지 미정"):
             pass
         else:
-            latlng = region_coords(nb["region"], cent)
-            prec = "sigungu" if latlng else None
+            latlng, prec, _ = locate(nb["region"], cent)
         plants.append({
             "id": f"n{len(plants):04d}",
             "name": nb["name"], "fuelCat": nb["fuelCat"], "company": nb.get("company", ""),
@@ -409,8 +490,7 @@ def main():
         if rp.get("coordsFrom") and rp["coordsFrom"] in coords:
             latlng, prec = coords[rp["coordsFrom"]], "exact"
         else:
-            latlng = region_coords(rp["region"], cent)
-            prec = "sigungu" if latlng else None
+            latlng, prec, _ = locate(rp["region"], cent)
         plants.append({
             "id": f"r{len(plants):04d}",
             "name": rp["name"], "fuelCat": rp["fuelCat"],
@@ -429,9 +509,9 @@ def main():
     # 풍력 단지 추가 (에너지공단 풍력기 위치정보, 2025-12-31 기준)
     wind_farms = parse_wind()
     for wf in wind_farms:
-        sido, cands = addr_keys(wf["addr"])
-        pref = SIDO_CODE.get(sido or "")
-        latlng = lookup_centroid(pref, cands, cent) if pref else None
+        _, cands = addr_keys(wf["addr"])
+        latlng, wprec, sido = locate(wf["addr"], cent)
+        stats["wind_" + (wprec or "none")] += 1
         disp = wf["name"] if "풍력" in wf["name"] else wf["name"] + "풍력"
         plants.append({
             "id": f"w{len(plants):04d}",
@@ -439,7 +519,7 @@ def main():
             "companyGroup": "민간·기타", "status": "운영중",
             "address": wf["addr"], "sido": sido or "", "sigungu": cands[-1] if cands else "",
             "lat": latlng[0] if latlng else None, "lng": latlng[1] if latlng else None,
-            "precision": "sigungu" if latlng else None,
+            "precision": wprec,
             "totalMw": round(wf["mw"], 1),
             "central": "", "market": "", "biz": "",
             "units": [{"label": f"{wf['units']}기", "mw": round(wf['mw'], 1), "count": str(wf['units']),
@@ -539,7 +619,8 @@ def main():
             f"전력거래소 EPSIS 발전기 세부내역({detail_year}) — epsis.kpx.or.kr menuId=020600",
             "WRI Global Power Plant Database v1.3 (CC BY 4.0) — 좌표",
             "제11차 전력수급기본계획(산업통상자원부 공고 제2025-169호) 부록 5·11 — 폐지·대체·신규",
-            "시군구 경계: KOSTAT 2013(southkorea-maps) — 근사 좌표 폴백",
+            "읍면동·시군구 경계: KOSTAT 2013(southkorea-maps) — 근사 좌표 폴백(읍면동 중심 우선)",
+            "일부 발전소 부지 좌표(강릉안인·고성·영동): © OpenStreetMap contributors (ODbL)",
         ],
         "plants": plants,
         "links": links,

@@ -18,7 +18,7 @@
     "totalMw": 6100,
     "mwEstimated": false,            // 용량이 추정치인지
     "lat": 36.9, "lng": 126.2,
-    "precision": "exact",            // exact | approx(시군구 중심점 폴백)
+    "precision": "exact",            // exact | emd(주소의 읍면동 중심점 폴백) | sigungu(시군구 중심점 폴백)
     "sido": "충남", "sigungu": "태안군",
     "address": "충남 태안군 원북면 방갈리",
     "addressDetail": "충청남도 태안군 원북면 발전로 457",  // 발전사 홈페이지 도로명주소

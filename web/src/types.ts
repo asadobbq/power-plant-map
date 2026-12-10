@@ -25,7 +25,7 @@ export interface Plant {
   sigungu: string
   lat: number | null
   lng: number | null
-  precision: 'exact' | 'sigungu' | null
+  precision: 'exact' | 'emd' | 'sigungu' | null
   totalMw: number
   central: string
   market: string
