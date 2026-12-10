@@ -45,6 +45,7 @@ button.ghost{background:none;color:var(--dim);border:1px solid var(--line);paddi
 .post .body{margin-top:5px;white-space:pre-wrap;word-break:break-word;font-size:14px}
 .reply{margin-top:9px;background:var(--goodbg);border-radius:9px;padding:9px 12px;font-size:13.5px;white-space:pre-wrap}
 .reply .who{font-size:11.5px;font-weight:800;color:var(--good);display:block;margin-bottom:2px}
+.reply-edit textarea{width:100%;min-height:96px;margin-top:9px;border:1px solid var(--line);border-radius:8px;padding:9px 11px;font:inherit;font-size:13.5px;background:var(--bg);color:var(--fg);resize:vertical}
 .notice{font-size:12px;color:var(--warnfg);background:var(--warnbg);border-radius:8px;padding:8px 11px;margin-bottom:14px}
 .empty{color:var(--dim);text-align:center;padding:34px 0;font-size:13.5px}
 .more{display:block;margin:16px auto 0}
@@ -101,7 +102,18 @@ footer{margin-top:34px;font-size:11px;color:var(--dim);border-top:1px solid var(
       var del=el('button','ghost','삭제');
       del.onclick=function(){if(!confirm('이 글을 삭제할까요?'))return;admin({action:'delete',id:p.id},function(){box.remove();});};
       var rep=el('button','ghost',p.reply?'답변 수정':'답변');
-      rep.onclick=function(){var r=prompt('운영자 답변',p.reply||'');if(r==null)return;admin({action:'reply',id:p.id,reply:r},function(){load(true);});};
+      // 글 아래 입력란 — prompt()는 한 줄만 받아 줄바꿈 있는 답변을 쓸 수 없었음
+      rep.onclick=function(){
+        if(box.querySelector('.reply-edit'))return;
+        var wrap=el('div','reply-edit');
+        var ta=el('textarea');ta.value=p.reply||'';ta.maxLength=1000;ta.setAttribute('aria-label','운영자 답변 입력');
+        var row=el('div','row'),save=el('button',null,'답변 저장'),cancel=el('button','ghost','취소'),m=el('div','msg err');
+        save.onclick=function(){save.disabled=true;m.textContent='';
+          admin({action:'reply',id:p.id,reply:ta.value},function(){load(true);},function(e){save.disabled=false;m.textContent=e;});};
+        cancel.onclick=function(){wrap.remove();};
+        row.appendChild(save);row.appendChild(cancel);
+        wrap.appendChild(ta);wrap.appendChild(row);wrap.appendChild(m);box.appendChild(wrap);ta.focus();
+      };
       meta.appendChild(del);meta.appendChild(rep);
     }
     box.appendChild(meta);
@@ -128,10 +140,12 @@ footer{margin-top:34px;font-size:11px;color:var(--dim);border-top:1px solid var(
   }
   more.onclick=function(){load(false);};
 
-  function admin(body,ok){
+  function admin(body,ok,fail){
     body.token=adminToken;
+    var bad=function(e){if(fail)fail(e);else alert(e);};
     fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
-      .then(function(r){return r.json();}).then(function(d){if(d.ok)ok();else alert(d.error||'실패');});
+      .then(function(r){return r.json();}).then(function(d){if(d.ok)ok();else bad(d.error||'실패');})
+      .catch(function(){bad('네트워크 오류가 발생했습니다.');});
   }
 
   var btn=document.getElementById('submit'), wmsg=document.getElementById('wmsg');
