@@ -1,35 +1,61 @@
 {
- "updatedAt": "2026-12-12 20:36",
+ "updatedAt": "2026-12-13 18:21",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
   {
-   "title": "[저널25방송 팩트체크2] 발전공기업 통합본사 보령 유치, 시민 의견은 실제 전략으로 이어지나… 보령시 행정의 5대 검증 과제",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FcEF1Mk5GT3d2ZWdNQ3BLM1IyOUVLQ0hPZEthTEMzOXpNdHViTGdVdkIwemdib0x2R1lNU0w5YWczSjRvd1FPb2pJNHYzNnhTQWU0TVpsLU5wYzN2bHhBenpMeks0OGVLR2cxTg?oc=5",
-   "source": "저널25방송",
-   "date": "2026-12-12",
+   "title": "정부, LNG 열병합발전소 신설 절차 돌입…‘탄소중립’ 딜레마 커지나",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nR3RndUw1S1AyRWloc0lrQnA5aW1ISmJuQUhYOEFXMTdxWVNNdVFaeEpLd1NtczBOd3lQZHFKOWlpNHVMRlBUNnJPR1Vfanc2UlhGSW5hQkMtZzQzZzdv?oc=5",
+   "source": "경향신문",
+   "date": "2026-12-13",
+   "tags": []
+  },
+  {
+   "title": "충남 보령시, “발전공기업 통합본사, 왜 보령인가” 시민 대토론회 성료",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82MUlIWEdVM2taTmVZanVJRXVCRGJVX0RmbXhLWFE0ZGM4YzUwOWhDYzhWVW1GaWgzZjlBaGx3Y3U4ZHZxdWNYX0hDNzhiTU1GWVgzaHdWaV90ZERVZllrRU5xa2ZhZl9CSWc?oc=5",
+   "source": "충청매일",
+   "date": "2026-12-13",
    "tags": [
     "보령"
    ]
   },
   {
-   "title": "임이자 국민의힘 정책위의장 '제12차 전력수급기본계획, 정부안 왜? 늦나' 토론회",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jOS1FVXVFNlktWmFIcGkzR1JNd0paNG01a244LWJ1SDFfcldTM082RXR0bUtMVGotRVFLdUNMaFNxVEFiZFI4RDlUV2x5UjFPNVFSaUtKWHdHRlEzR1Fmckh4d0ZTdDQ?oc=5",
-   "source": "전국구직노조신문",
-   "date": "2026-12-11",
-   "tags": [
-    "부안"
-   ]
+   "title": "㈜김천에너지서비스, 김천시에 장학금 기탁",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2Rm44dFNPQ2RkUFh2QkxYTU1icFYzZ1U3a3VGZzJBMjh0RGVfUS1jTmUyVWF2bWQ3SzNPbmp5TGFPRlA2Mm04YzlTU1R3SDVEdjFpRklqZGdDVTUtelFabFhR?oc=5",
+   "source": "매일신문",
+   "date": "2026-12-13",
+   "tags": []
   },
   {
-   "title": "[초점] 미래 전력수급·원전 비중 시민에게 묻는다…원전 공론화 본격화",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iYmtEZHV1VEZ6QTJRMnEwOUtOQVJZWGF6YTRhTG5FYXYzSjR4blNKY2pvbEFycEk3UU5rdFRrYnJqUEtlczRTLV9TMEtrS2tXeE1GbnZYeXdoUjNYZ25XT1lKZV9ONzlCbndLLWl3d0dtUQ?oc=5",
-   "source": "에너지데일리",
-   "date": "2026-12-11",
+   "title": "LNG 열병합 1.3GW 주인 가린다…내년 1월 용량시장 본입찰",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWjdhZjRMOXRtb2QzS0lyRlZieEp4U2piRFVIWFdFemxpRno4U01fcDlub0dGR0hkdGd3TzFwVmFKUlI4amRPdkdpaHVDTVpaWnNRdmVCbHYwMlpSSTJRNUtBLVRlUXNMcE5VctIBcEFVX3lxTFBva012bVJzcDYzb3ZMYWl5LWU4V0l6YnhUcHAxNG5JRFM0eldSSHRCRl9zUmVVZmpLeGw2RS1DSGF5LUFqaWFrUnpiU2d5NjNJNlFWd1BjVVBONHk0OGdzaXhpR2lPMmc3TlVydHhYZ0g?oc=5",
+   "source": "전기신문",
+   "date": "2026-12-13",
+   "tags": []
+  },
+  {
+   "title": "원전 비중 결정 늦어지자…전력수급계획도 해 넘길 듯",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pT0VaRVJMQ3hZNkdFNklITnl3dWFIel9Hc3liMUhGcVd4dXJTcmZKcW5jR3djRW5JTElmMHVLLUR5WEphMVNKU1hyakVoM0VjUmRnVnFIOWliSUxORzJ2eTh3Q2xEYWt6ZEM0SWl5V0ZxcGw20gF0QVVfeXFMTWlPRVpFUkxDeFk2R0U2SUhOeXd1YUh6X0dzeWIxSEZxV3h1clNyZkpxbmNHd2NFbklMSWYwdUstRHlYSmExU0pTWHJqRWgzRWNSZGdWcUg5aWJJTE5HMnZ5OHdDbERha3pkQzRJaXlXRnFwbDY?oc=5",
+   "source": "팩트인뉴스",
+   "date": "2026-12-13",
+   "tags": []
+  },
+  {
+   "title": "정부 원전 공론화 막바지, 반도체·AI 전력수요 대응에 새 원전 확대할 지 주목",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vSWRUVVVvYW0tbjJFdi1nZmJkaUdvNXdVOHhBcUszd1hFbHBiN2JZZE45Q3Y2M0gzQVpBQmdqUktkeTRhS1FYS3VCa1dCREtFcTUya3RjOUpEOXV5dUdvMTAtTFQwMFo2OTdoM1BnUUFMemc?oc=5",
+   "source": "비즈니스포스트",
+   "date": "2026-12-13",
+   "tags": []
+  },
+  {
+   "title": "전력수급기본계획 원전 공론화, 시민 토론 13일까지…이달 권고안 제출",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DdEktSzdpd0tCWDZLUThNanlqeWVROTZjcjMwY2lqLXJjeFgtT0cyZkY4ZDJ4SWhCM3Y3T2M5MThpeUs2aEYxb2x5cTN5akk2V1NpMmFXN19yTldXQ2tTY05acTY4dw?oc=5",
+   "source": "제민일보",
+   "date": "2026-12-12",
    "tags": []
   },
   {
    "title": "석탄발전소 문 닫은 뒤 일자리는…‘2차 이하 하청’ 지원 공백 짚었다",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PakpaczZLZXJCQlpfaHQxcW80akpMUW5EU1VFVFdESkNLeHo0Z056ZkFiaEVBQ1JvSS1ScW1OSWVFWFFVTFVWSGdzMkVzalEzRzlLT1pNYWdnVTVuS3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YNkpBWUJ0OUZzSG0waV9lUVF0UndVZlBwRE9pejBKZUdvZG1Ha0NiMUtaQmZnM3cxeFpEWV90NFZMdFVSaXI0UmxfOWdQT1VLa2hCOEdUTmxDUVY3V1gwWnlYYw?oc=5",
    "source": "데일리환경",
    "date": "2026-12-11",
    "tags": []
@@ -42,20 +68,13 @@
    "tags": []
   },
   {
-   "title": "엄승용 보령시장 “발전공기업 통합본사 유치, 정치 아닌 정의로운 에너지 전환으로 풀어야”",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wcTdxRERoYm5oRTh6c00zNHlXek1fOUtKX0hyNlRNOWllV2JINlJUMEJXNWljR1A0RFBnWm1VOGpPZHgzS3RFVm5DaHh5OWZZSUVPS3JrQnBKYTFfR29FSi1nY0FTT2NrWm90UnR30gFuQVVfeXFMTXBxN3FERGhibmhFOHpzTTM0eVd6TV85S0pfSHI2VE05aWVXYkg2UlQwQlc1aWNHUDREUGdabVU4ak9keDNLdEVWbkNoeHk5ZllJRU9LcmtCcEphMV9Hb0VKLWdjQVNPY2tab3RSdHc?oc=5",
-   "source": "중부매일",
+   "title": "1600여명 고용 기반 지켜라…보령시 ‘발전공기업 통합본사’ 유치 총력",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RkN3bjdadTNrTGJtTk5ObkhHd29YZWkwbVlXR2VlaVpESC1VMlBsTUsxY2RfWjVOVmczTlZocFRzRlRyZDlVV3V4akJXVUctZGI0emJzUTUtelY1ZXpZWWtJdUVwa2NJ?oc=5",
+   "source": "녹색경제신문",
    "date": "2026-12-11",
    "tags": [
     "보령"
    ]
-  },
-  {
-   "title": "정부, 석탄발전 폐지 본격화→‘정의로운 전환’ 해법 모색",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTHFoaWhpMjJTbkxTbzhpR1NxRTJ1Sk41N1A2Z2Foa2prY0pxT3BzdDJqN3ZuaHRLZkRCQV9maVRpZWJnbEpSZFRaaHY3cmRqV0FwSTZVMTJLSDdDN3FNcGxjTjFuVW1NeEHSAW5BVV95cUxQLUxUbmJEN3NGWVlKMk9sWkV6QVcxRml2LXp3ME91cXVMSXdsdVV0OUg2c1N4d1A0d1ktNVpxSzF4dVBsY3BqaXJZUjE2bFRUaXFYZUpGeDRuYmgzYW9kMGNWMGxwVjRUR0JaaUVsZw?oc=5",
-   "source": "넷제로뉴스",
-   "date": "2026-12-11",
-   "tags": []
   },
   {
    "title": "제12차 전력수급기본계획, 왜 늦어지나…16일 국회 토론회",
@@ -95,6 +114,13 @@
    ]
   },
   {
+   "title": "[전력안보 재점검]전력수급기본계획 왜 늦어지나…정부 에너지정책 도마",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EN3NWWHhSWGdmVzFXcnJwNE1lTjd2N0x3SWZBTk5iNmw1VEF4LVEyNXlEazBBR1JXSXQ1Ukh3bUlNelRGZ1pLT0RSNWl4Z2xkcjZxa0RVOWJ0aXZZclB2Y2N1ZUdHY3I5VVJCbGdDTVI?oc=5",
+   "source": "전국뉴스",
+   "date": "2026-12-10",
+   "tags": []
+  },
+  {
    "title": "첨단산업 전력수요 급증에 탄소중립·녹색성장 기본계획 수립 지연",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5",
    "source": "기후에너지데이터뱅크",
@@ -102,9 +128,9 @@
    "tags": []
   },
   {
-   "title": "원전 비중 시민 판단에 맡긴다…공론화위 사흘간 숙의토론",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TVzlkRUdTcTZyamdTRDNoUmNiODdUM1JuT1pscXZhd2hPVi12RS1EYlZqcUF4UEQyVlI1V1lfcEhwR3lKX0tVa19hWGQ2UVhQS3MxMnJEeFAwMlpnOTlTTmpUNTM1NktKRF90Q9IBcEFVX3lxTE9LNzJxR3FOZVMxbFlLQ2YzakhuNUxSVEJqLU8ySUVKQm5NMUowT2lhRnp5Q0h1S1NVZEVRMEhYbXNWeHM1bERvTWs1SlZLajJDUkVZU1V2dnkxdHo3YnE3WE14eGlzWmpnX2RsZUNHSjk?oc=5",
-   "source": "전기신문",
+   "title": "이재명 정부 2040년 탈석탄 목표로 '정의로운전환 특구' 첫 지정 추진, 지역 일자리 창출할 대체산업 육성 과제",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJeE9PNFBnUEN6eHRVRUt2TE9hbHdLMFF2N0xSYzViU2Y5M3hFQXU5cDlBLUlhUnBhYUowWDJadnpVN2hlNzAtY3pMVGhrZlotTWR5ZHd3NWx4UnlnWkdKNFMtZEtWbm9UeWRpbUtRVUQ2dmM?oc=5",
+   "source": "비즈니스포스트",
    "date": "2026-12-10",
    "tags": []
   },
@@ -124,15 +150,15 @@
   },
   {
    "title": "음성군, 2026년 발전소주변지역 지원사업 우수사례 선정 쾌거",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEYl81S01fejNvZjFaeFFBVGNLZUhpaFVmQ0VvdWZKSFR5ckV0VUxNSDdyaGpESFR3dllhN04yMzI2V2tHUXgtc25pQlhUSllUV0NrTXl0WFhzaGdYeGlySVhZT0JqdmpBVFRRUGZ30gFyQVVfeXFMTmhJWlN0bVUyU0dHcmVHeXNWOW1QY19GS3ROWlZOUWluUG42blI3Y29ZNFN0TWI2SFVZcXVxd1M5QlR4M3Y3b2JtV1Q5VGIxUHFSa2tjZ0w5ZDlEcUdZYTgxZjVVSnhselhXcG81ZXc4dEhR?oc=5",
-   "source": "엔디엔뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sbkZKeWJnTk5QdDJnX0RJeW41ZlJxeVhfODVuN1l0S0xTTlZnVmN4b0pwWDhLcUUwZkpVdnZqU0xrTnFVV2lidWhLbVlkWndXS2xlTDNnMVpfNjg1djNkMUFrWS0tUQ?oc=5",
+   "source": "중앙매일",
    "date": "2026-12-09",
    "tags": []
   },
   {
-   "title": "음성군, 발전소 주변지역 지원사업 우수사례 선정",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nQkpMelZFT1owVTNoYWFVcHdoWGs3NkNHd0JCekdVN1pwNVRsNG1IcF9KcS04eHg0SFlONDBxSGJuTzN3Sl9zQjdOQVd4UWdFb20tdzRXSjg5THVzclk2MURXNUY3aWtNa0Rr?oc=5",
-   "source": "음성신문",
+   "title": "음성군, 올해 발전소주변지역 지원사업 우수사례 선정",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PNllXcmlFY2ZVYmgyYXNHbEFyWGYwR1kyaEN4OGRQdzdrSzQtNWY0WFU3Z08wWE81dTgzWE9fWTRNYjk3azB6MHZNa3YtUkRpYUE?oc=5",
+   "source": "노컷뉴스",
    "date": "2026-12-09",
    "tags": []
   },
@@ -157,36 +183,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05NFRFS1daTXFfRGx1VTkybkVLWjZQdlFDZmM2MlBwdXlvWFZJTi15TGtwUXhObnoxWkFhUk54V2dUOW90b25FUF81Q2hsSG02bl85ZDB2VDQ4SEt6ck82ajlMVktMd3M?oc=5",
    "source": "강원도민일보",
    "date": "2026-12-08",
-   "tags": []
-  },
-  {
-   "title": "[최혁준 서부발전 공주건설본부장] 공주천연가스발전소, 연료전환 발전소 건설경험 ‘계승·고도화’ 이룬다",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNV3dnaklJS2V4VkhXWjA3RnFhUzJYeXUtVlQxamZtRFdlejc4aFMzLUw4M3pfdFJCUDNCcEJQT3dHTG0tSFF2YjdRTURnSVhCc3gxSVo0RU5aOVpUbmY5U3c5em5wUQ?oc=5",
-   "source": "일렉트릭파워",
-   "date": "2026-12-08",
-   "tags": [
-    "공주천연가스"
-   ]
-  },
-  {
-   "title": "석탄화력 폐지 지역 돕는 '정의로운전환 특구' 내년 초 첫 지정",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdmpzWUFZcTdGeDdjRkJXUjhITk5aNXlSbFJYYUE2eklVY2VBdXB6YncxYndiTjFqZHY3VVdaUkxWNWZ6Vi0wOWJicFVSQjIwTzJySjdVVHl5UnFTaWs1WG02eXl5ZkVv?oc=5",
-   "source": "https://www.2news.co.kr/",
-   "date": "2026-12-08",
-   "tags": []
-  },
-  {
-   "title": "충남도, 석탄화력 폐지 대응 기금 100억원 추가 조성",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tX2VXUXkwZU5HOVo1WXI0M09pRzBJcl91TFN1OGhsVE41VUJDS3pqRjhPMlJyZnJKZFBCdjB5Si1EY2sxVnNGVUQ5cHRGcFFDcUE?oc=5",
-   "source": "매일경제 마켓",
-   "date": "2026-12-07",
-   "tags": []
-  },
-  {
-   "title": "충남도, 석탄화력발전소 폐지지역 지원 기금 추가 조성",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwOGpLMTBSWjc0VmtnUng4NzNmT1U0aEo4U21CYW5NcER1SXBpQmNrdF8wZHNTTjV2NXZiRFgwSFg2RTYycUNtVzBYSE5IRDRMRHZrLURCeDlFTWlSXzM3azhPSnNibmR2cjJqWEF1c1N2WUU?oc=5",
-   "source": "충남일보",
-   "date": "2026-12-07",
    "tags": []
   }
  ]
