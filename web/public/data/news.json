@@ -1,38 +1,115 @@
 {
- "updatedAt": "2026-12-17 10:58",
+ "updatedAt": "2026-12-18 10:05",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
   {
-   "title": "한수원노조, 제12차 전기본 정부안이 늦어지면 국가 산업경쟁력은 약화된다",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94TlJqLS1pQWF2RjBIbk5mNEczQ2hkMjRMZDcxZ3dIcVZLTzJBX1Rxbkg5bGxXVkRqZXdwLUpNUGstODVOUGNSTkgwY0Z1cnFWRHVYNXlFbHlNVnJzQVpWQTV3RVI?oc=5",
-   "source": "일렉트릭파워",
-   "date": "2026-12-17",
+   "title": "고성군, 석탄화력발전소 폐지 대응 정부 지원대책 건의",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80ZlVLLVNEVkFWQ3BTbDVkVHNnZ2tTVzNrdjVJN01UZXAxVW5kX01GSU5Fd0hFb2Z6LUJzVmZZZ2RWSWZuc1VKQk1VTjljU24xSnZfTWthTjEyNS1nYk5UOTZEOWpTNlhZ?oc=5",
+   "source": "고성미래신문",
+   "date": "2026-12-18",
    "tags": [
-    "부안"
+    "고성"
    ]
   },
   {
-   "title": "정부, 2040년 석탄발전 60기 폐지",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80V0dFajJWdV8zRlFSNXo1ZzdLYm9vUnJ5YldGc2RKSW9ReHpCX1BRUV95RmlBR1hNZl9jQVd1RDNsc3h6U3ItUTB4ZThoQlkxZFFjOFhiazZmRnRGd2hKS1IxcXhPVTdi?oc=5",
-   "source": "환경일보",
+   "title": "충남권 석탄발전 폐지지역 3곳…기후부에 지원책 강화와 핵심 SOC 확충 건의",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDM2s2ZnBqZnY0eU1VQWVIeXprZ2tvT3d5bTBnZzFmR1Z4RmJSdGpKZDJXb21vVUZGaUFfVUhSM291a1I3TXM5ekZ2eHozbUNXWndNTkpmR2ZyQ0s0d1FycWlPTQ?oc=5",
+   "source": "쿠키뉴스",
    "date": "2026-12-17",
    "tags": []
   },
   {
-   "title": "하동군, 석탄화력 폐지 앞두고 양수발전소 건의",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nWUprdU1UNVV0WGZic2lOVFMtS00zSlk0di0xOVFJQU9DWDI3cl9EWGNiek1MSkFCUHpXR3NQZTdlMmxLUUdkc1VEZHpPUWRfcUs3QlR2NjE2QjBoWTI2ZQ?oc=5",
-   "source": "메트로신문",
+   "title": "하동·삼천포 석탄화력 폐지 시점, 2년씩 늦춰진다",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EOUs1a0ViYlRWalRwZ2pXTEx0NTZZeXptbTI2MDlEUXBVVXc5cGxIN1JCMV80bE5IbjBaN0l3MDFBYS1FNVQ4RmR0RGhyeUNCejlaclI1alk4d25XRmtwNnlqZWtMYTlJbWtz0gFvQVVfeXFMTXYtNXBuMU5QNnp4Rl95ZGdYUmVPU2s4VzZrZUJWSEhoSFgtOFNVaEMwVm1oTllpbDd0cU5SQ0tzazNNdk9CTFFqRjNUUXVCWFZOWjdhMm5iQWpIVF9WTlVXdVZFRGUzNm1RNkh0X1A0?oc=5",
+   "source": "경남연합일보",
    "date": "2026-12-17",
    "tags": [
+    "삼천포",
     "하동"
    ]
   },
   {
-   "title": "석탄발전 60기, 2040년까지 폐지… ‘대체전원' 로드맵 추진",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81eTBseW5TRGJZOEFoOFhVV193UEVRWV9KbEw2Rld2SUpUbktPQ2EzX1dTQ1dFQjRxUFF6QUZUYnA4TTlZd1haa0I0VUhXUEM4S2ozWWZlZGNuTVVVbW9IZy1FakRIM1RQ?oc=5",
-   "source": "오늘의한국",
+   "title": "경남도 건의 반영…하동·삼천포 석탄화력 폐지 시점 늦춰진다",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZWUJYYldFRGVpbW1ZQndmdTNCOGEtaFFsdXJtWlpHQW84ZkZtb0pHYUhYdGdXWml1NEQ2VEw4a2dkR0pJSktYTlRvYTAwRGlGaVBzZg?oc=5",
+   "source": "타임뉴스",
+   "date": "2026-12-17",
+   "tags": [
+    "삼천포",
+    "하동"
+   ]
+  },
+  {
+   "title": "전력수급기본계획 원전 공론화… 재생에너지 보급 실적, 원전 비중 재검토 기준으로",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlLVdIeU4zU3lhV0MwNEEtZWQxMDhrWGc0Y0phN2lHa1NLYmZXS0FDWnBDVW1aV3JNclZmMTFJQjZ2N1lhU01rd24zOVZ0RktnLXJ3b0RzOXFUSmZEQjRSbzNKdnlkdnJIaWJCQVZOVGEwQQ?oc=5",
+   "source": "인더스트리뉴스",
    "date": "2026-12-17",
    "tags": []
+  },
+  {
+   "title": "빨라진 탈석탄 시계, 발전공기업은 재무·고용 ‘이중고’",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4TldmNkZBZkxpaFZXVWZEZWxZRzIweHNPcHBvUEVSZEpPN0hGWGg1VWF1aWVKUXVxV2JxNW0tdDhvdDI2WVlFUlJtSUpmOWloT3NPRDlQWG9CTEJwem50OFlob2pGd1JLems5UQ?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "date": "2026-12-17",
+   "tags": []
+  },
+  {
+   "title": "에너지공기업 청렴도 여전히 '미흡'…'2년 연속 1등급' 남동발전 비결은?",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pVGNuY0pvZ09fWVpiUUtGMGlrVnhvVVRRRmtaaURpMEJhYmpZZUNRZ2k5Z19mUUVZMi0wUUk0amhlaE9Ha3QtbWtLXzJxcGc3YkQ2a1lFekowT2ZK?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-17",
+   "tags": []
+  },
+  {
+   "title": "당진발전본부, 취약계층 따뜻한 겨울 지원",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HREpkZENwNzljbjZ5REQxSG1TaE9ieGU1Z3NlaERXOEd5VURGUHpMU1ROTkJSdUxNS2FQNnJ4OUlqRF96NVc2NlhhMUNuT2YtT0QyNm95a2lhQ1JJSUo2MkNwamM0cmtuYmw5eGluUlZzdw?oc=5",
+   "source": "투데이충남",
+   "date": "2026-12-17",
+   "tags": [
+    "당진"
+   ]
+  },
+  {
+   "title": "하동·삼천포 석탄화력발전소 폐지 시점, 2년씩 늦춰진다",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WWkYxVElsLTFDSThzd0NYcWdWRlN2M2ZDTndKMWRrUGUtYmo2THgtUUNXZVp4TXJzTzlucXczcXV3MDNZamt1aG9sVHZFaEFMT1R6V0RsU1RwM1F4Z0QyRHc3OUx6S005enpNUjJhRXA2cDlTT25ZM9IBeEFVX3lxTE1WWkYxVElsLTFDSThzd0NYcWdWRlN2M2ZDTndKMWRrUGUtYmo2THgtUUNXZVp4TXJzTzlucXczcXV3MDNZamt1aG9sVHZFaEFMT1R6V0RsU1RwM1F4Z0QyRHc3OUx6S005enpNUjJhRXA2cDlTT25ZMw?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-17",
+   "tags": [
+    "삼천포",
+    "하동"
+   ]
+  },
+  {
+   "title": "정부 탈석탄 계획, 영흥화력 5·6호기 폐지 무기한 연기 우려",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4SUtQU1Z1bm9sT29nUldvNXoyTnU4NEdxZmFpay1fVnBLQVBmNDBVZy1rcUdjQW5MWXhpaE4wU0RCZURVdlZGZ1F1UHdrOHpIR1JmdjBIZWRpdVZaUkJxeWNKcGdrOG9GcUxzU1phcHM?oc=5",
+   "source": "인천투데이",
+   "date": "2026-12-17",
+   "tags": [
+    "영흥"
+   ]
+  },
+  {
+   "title": "[탈석탄 청구서] 빚 많은 발전공기업, 민자발전소까지 떠안을까",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpY3B1eGpCV2QwZEdCUnJySVZ0Tk5BanRkLTJSZUZwLU9VWUl5elZFelRKN0YyVVNhZC1fOGYxM0F1M25sNUZjTW9mQXgyTlhhb0FSWTVjSWt1a2JxQXVuRUlOOGxuX0d4NV9GVlgyb2U?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-17",
+   "tags": []
+  },
+  {
+   "title": "[포토] 원전공론화위원회, 전력수급기본계획 정책권고안 전달",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92YWxWbFljdUNuWmxzZ2lfNnlGWW5FcVFxdnFISjRZTFZlcE5VZXdFcV9VcGo3aXlmdzdPa1cyVU1OejYtVVZHSk5Jai1lYzA1YThTa2FzSUx1bkRObFBCQzhtelhVNVI0TGhQSg?oc=5",
+   "source": "파이낸스투데이",
+   "date": "2026-12-17",
+   "tags": []
+  },
+  {
+   "title": "SGC에너지·SGC그린파워, 군산 인재육성 장학금 전달",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTzAzdklMaGh6emRLU3BtVjFiTUs5QTlkYjFSa3pqd2VBYmk0WXJTSnp2YWFHWnNlM09tdXA0WkRJOG9rZWo2S2NGTFlINFh0cWMyYUVCNFoyZzh0Tndnem1WbnVRMDV3YlNSQndaTXo?oc=5",
+   "source": "신아일보",
+   "date": "2026-12-17",
+   "tags": [
+    "SGC에너지",
+    "군산"
+   ]
   },
   {
    "title": "[석탄발전 폐지 로드맵] (2) 용인 반도체 클러스터 LNG 등 대체발전소 건설 속도 관건",
@@ -42,55 +119,32 @@
    "tags": []
   },
   {
-   "title": "'2040 탈석탄' 사실상 철회…영흥火電 등 9GW 존치",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uem5OdjgtSThjQ3BMb0hGaXVubzlTRHVnOVRaYVVjeGljMGZkWUtLQVk0TlI3MWZnQkZHRUM0YTM3Sk11V2VqRnhKUjVuSXNndHlBdHc5eE43b3JoWGwtYVVURGRaQ3fSAWtBVV95cUxQaDFSa2F6TndxZEtUNWJ0UHVPSHBPRThBS015b0xrcl9FM1o2Vzl1dXdGMnJCank0bWMyc0ZwcDZzU3NFTDVyZlVTV0RxdjdnZGY2aUhJcTNmMXhVZ3pWNmM1SWp4NVlTYzYzSQ?oc=5",
-   "source": "이투뉴스",
-   "date": "2026-12-17",
-   "tags": [
-    "영흥"
-   ]
-  },
-  {
-   "title": "하동군, 석탄화력 폐지 정부 지원 촉구",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeEUzRG1waTVNRWFtYWVROVJicWRkYk12QW5rR20xdUtfLWxfMFhvWlNtMktLcEViUXdnVHNEQjRSV0hYQWFVT0k3aC1UMENLQk5hblhwbnJPdU1XY0ozZ2ZwQUw2a3kxdUE?oc=5",
-   "source": "경남매일",
-   "date": "2026-12-16",
-   "tags": [
-    "하동"
-   ]
-  },
-  {
-   "title": "군산 SGC에너지, 지역 인재 육성 장학금 6850만원 전달",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kQXdfNmZCMExfTmloSmpzalFiUWhNWUU3WnVMazV3N2JlZW85SkNOM3ZhRm5oUlBpRWgxX1lKRzdDdVJuSy1fcmRKNDZEdnFOUjNLLW81djNpZ0hsZ3d4MFJpZWlMUQ?oc=5",
-   "source": "www.focus1.kr",
-   "date": "2026-12-16",
-   "tags": [
-    "SGC에너지",
-    "군산"
-   ]
-  },
-  {
-   "title": "전력수급기본계획 지연 원인·해법 모색… 임이자 의원 토론회 개최",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSElKbDJ3dmtVeUpHbllPVElwTXZxVXpHWllEODItRGxtal9SeWNnREpsWTBIcjk4cFc5NHpuT0V3a3NJenZ6YWphQ29wV3JmZWswRWpNa1d6NWdtRElYWnc1QjVGQTg?oc=5",
-   "source": "영남경제",
+   "title": "임이자 의원, 제 12차 전력수급기본계획 수립 지연에 강한 우려",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBvbFBwVFIxV3lFcmV3M05TdHFvem1fWXdJVTVIU0tlcHloSmJtM2NqRVNOcWxrR19WRDNLRWRWR05WVXNR?oc=5",
+   "source": "다경뉴스",
    "date": "2026-12-16",
    "tags": []
   },
   {
-   "title": "LNG발전 준공 줄줄이 밀려 '은퇴 못하는' 노후 석탄발전",
+   "title": "2040년까지 석탄발전 60기 폐지…LNG 발전소 등 대체",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oRXAwLWhSNklBcDgyd01NVFNTeEo3cnZJMnZZLTBfY3BzdzBsOVUxekhaN1RIUGU4aU1SWDVsU3Z4b0N4VGQ4R3hNQXM5LThWb1VwX0NJWUxYQdIBX0FVX3lxTE9GMXBfYlZkRHVmZjUtZXJfWGVUSDJ1UnhUdjB3OWJmcWdBOHJReGstRjRYb0FoNkhFYzUwVXpLQllIVTRBOTFydEppSDFteWZCbXV6LWV1cHFqMlhlcEJF?oc=5",
+   "source": "경향신문",
+   "date": "2026-12-16",
+   "tags": []
+  },
+  {
+   "title": "LNG발전 준공 줄줄이 밀려 … '은퇴 못하는' 노후 석탄발전",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5bjZXMXB5LVFveXhlQmdLbmNZa3oyYUpscS1BWXNJdl9MbkwxRDIyaWtsTVYyRmJya244NXV0clhXMEJQYkVrUEExX0V0UnBBZnRmYQ?oc=5",
    "source": "매일경제",
    "date": "2026-12-16",
    "tags": []
   },
   {
-   "title": "영흥석탄화력 1~4호기 폐지 1년씩 앞당긴다…5·6호기 ‘안보전원’ 지정에 영구사용 우려도",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VRzlqOW11U3RDZUxIcXlHT2pfUThzVjgwakZIMHN1LWstdlA5b1N4Z0NmYVZ0b3ZlNTZyZEFoU1ZYTmwxX1diZjZ3SGVNU0VETHc?oc=5",
-   "source": "경인일보",
+   "title": "\"석탄발전소 폐지시한(2040년) 너무 늦다\"",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zQVI5OHgxMEp4LUo0SnBZZ0ZDZWhhUFpQTGdkbEVPWnhDTk9PdkRWZjZMU1ZKQXNmQWVBaVdUOUhMX1RmazBtaWRSeHk0SUdLeFhrQ2NENVdLeXFjdkxrYnc4bGdDaHFZVk0wdGJB0gFyQVVfeXFMTm55UDg4VkwwVnBfdThZaDI2dGlJNWszWjdVc2xKd0w2Y295a1hNV3M2S2htWC1odURGT000Mmd2c0xLeUM3MUZYdEVRSDdSQjFDbzZCdS1fR3lNTVdlLU9YZG1MaXUwM2c2RWZEUVBTUi1n?oc=5",
+   "source": "뉴스펭귄",
    "date": "2026-12-16",
-   "tags": [
-    "영흥"
-   ]
+   "tags": []
   },
   {
    "title": "석탄발전소 폐지해도 송전망은 남는다…기존 발전부지 가치 재조명",
@@ -119,22 +173,6 @@
    ]
   },
   {
-   "title": "석탄화력 빈자리 메울 '서해안 에너지 거점'…보령시, 정부에 특단 대책 촉구",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VLVpXVVFvZ1VGbi1obV95b2p4MGRMUExLUVBZNUlNcmRQUC1IZTgzRFk0by15QUpXeURrMUxaMnQ4V2NRaXpsUjNRTUpURC1rQV9ELTJJSGRsOGV4RUNRZC1ha1BYeVJOZ2x3?oc=5",
-   "source": "프레시안",
-   "date": "2026-12-16",
-   "tags": [
-    "보령"
-   ]
-  },
-  {
-   "title": "“발전공기업 통합본사 충남으로”",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaNEVhX0ZVMVpoXzZrOVROYVQzelA0MzdzdHlrV0Q5MUp3VXA1RUo1bUZsTDBiTjBtemRBdWNnNHVxcW8zaGdWSWFHU0ItaTJUYTUyQzg1cFRoTy1NQ1RjTnBZTkI4N3UzN0E?oc=5",
-   "source": "금강일보",
-   "date": "2026-12-16",
-   "tags": []
-  },
-  {
    "title": "장동혁, \"전력수급기본계획, 정부 우선순위에서 뒤에 있을 것\"",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10ZGt3OTJaSWVlT01CTVpSNlNIamI2MWZ2dENuY1NCaW5WNVVSXzFhRGlTYmoxZHlqcjZlOVRxZUhpamZmLXJCOVA0RUVXTFdK?oc=5",
    "source": "cpbc News",
@@ -145,20 +183,6 @@
    "title": "[기고]대한민국 에너지 미래를 품은 전남광주, 발전공기업 통합 본사 최적지",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wMXNYUUJHd1RvRS05WlVRNjdNdDhMZXVrb0JoWW96Q29iWVBLWmN5dkV3RGF6djZFLTZMVFl6NjNIOWpxSlVuN09fYnQ2QkdsbHfSAVNBVV95cUxQMmxzRWtETGViU1JmaGpVSGNEY1pySDVNR0xNU2JEOHNlRUNULUc3QWQ4a0R4SDdwanVpcTJ6N28xTU5qbVJSRjFjbDVITHdzckdzUQ?oc=5",
    "source": "서울경제",
-   "date": "2026-12-16",
-   "tags": []
-  },
-  {
-   "title": "장동혁, 전력수급기본계획 지연에 \"정권이 대통령 죄 지우기 우선\"",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12SktGMEExOEVHWldSTGZ2dGZwajNPNmlEV1ZMLTFOaVdRaHl0dEJOMFNPNEpkQThmcXcxU1ZQTVVJdThTUm5GcHhIM3lmN2p2RFpGWjlvYWtnbzFBVURhLdIBeEFVX3lxTE1sOEd6SE8tMWk0eG5udEZkRUlHZEVDQUE2YjJnNGEzR0QxZDRqRnlDYk9XUUR0NDVORkU3X1dZNDFxbnl3YnJyV0Y3RE8zZGFTZHVsUnpmMWxQVDE2VVdHUVotRWN1bkxOdXJIWUFuMjZWMlVTU1Fkag?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-16",
-   "tags": []
-  },
-  {
-   "title": "전기본, 법정계획서 정책 지침으로 전환 제안…민간 투자 자율성 확대",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QN09idlRKUkEtMkFFbFlEbVYzenlfZ0NpakhjcXpzV3ZlWGp1cDZkUkIwNWx4M256bVlHWDZYSzRrTWp4VzdWcWZMdzRMYlNWQnJfcW1mRndPVms1dkRJamRqWllXaGkwRDhkWQ?oc=5",
-   "source": "ESG경제",
    "date": "2026-12-16",
    "tags": []
   },
@@ -176,27 +200,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZDNlRnRZV0ZYUDVTMWhiZFhtOHZWemJnOHdUc3FheXlMWi1jS0ViekxzVVlyZDRXel83bE5Rd3BVdmZlaFZMVjNFcFpLY1F2MUV4X3JpTUpUYTZSUVAzMXA1VGRDNDJQVkJR?oc=5",
    "source": "일간투데이",
    "date": "2026-12-16",
-   "tags": []
-  },
-  {
-   "title": "남동발전, 공기업 유일 청렴도 1등급…2년 연속 최고 평가",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QQzZLSnZfcGJGcHpleXMxSFNjc0xidTZBOWI2WW1reERkRlBiVmh6UUw5YjBDRFhjeGI0LTZxUDRvUGZpdG5EMDNLRXhadDBFYzJldkoydDBYNnp5?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-16",
-   "tags": []
-  },
-  {
-   "title": "\"전력수급계획 조속 수립·원전정책 기준 마련해야\"",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fZDVxQmpFSjdmczJXU2Raand1ZzdKSWZZb1puNjdONnZNWjlUdDhSWXpDWHhYMUlzSEFSQ1RFRlVwUW1ZcFp5alhHTkQ?oc=5",
-   "source": "에너지프로슈머",
-   "date": "2026-12-15",
-   "tags": []
-  },
-  {
-   "title": "발전공기업, 지역 상생·공공데이터 활용 확대",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMnJUX2lITk9iaWhSTlZGMmJuQ3dqTVJSSERQOXNTSGlwSmk3Vl9RMF9QckpKUTBwY2JfU0NaN09vcm9YTWdMUnV1VzhVaVM3Z1RPQW9abXVONlZQN3AyWm55TTcyV2pUZkI3dnRfMEvSAXRBVV95cUxPUWVLdlZNbjZ4RzZDWUFfaGRJRV93RTg3NE93bzczekR6LTUwMW1paDN3VmVBaVVUTl9PZ0U2bnRLS3ZiYUl2M2ZzYVFIY3Rhand5S2d3Q0s0WmlxQTl1bDQ5b3FzVGowLWZFNWhKajh2ek1VQg?oc=5",
-   "source": "주간한국",
-   "date": "2026-12-15",
    "tags": []
   }
  ]
