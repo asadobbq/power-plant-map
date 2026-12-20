@@ -1,14 +1,7 @@
 {
- "updatedAt": "2026-12-19 09:57",
+ "updatedAt": "2026-12-20 09:17",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
-  {
-   "title": "충남도의회 정의로운 전환 특위, 석탄화력발전소 폐지 대응책 점검",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdE9zYUZQVjJ2WlF3eFh6NzRZZ1M0ZV90dmRrelhnRGVFMmRXSElBTHZXY1lvRGZnZ2J5SGt1SmJyNlAtbVphSDVNNWZtdEg0OUpaUTRoWlJLTm0tZml6aHJEcFdlUklxRkluRg?oc=5",
-   "source": "이론경제",
-   "date": "2026-12-19",
-   "tags": []
-  },
   {
    "title": "[현장] “재생에너지 100% 선언하고 LNG 발전소 승인?”…제주 시민사회, 사업 철회 촉구",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fM2FNMHJBYTJjSnZkd1FOc0hJck56WWI1anVkUUU5dV9YczZQNmFnazk0eGo1UXh6dEczNzVpVGJxWjFWUnJqWldKWTF5Q0haN0tXdDYxQUFZYl91MTBoQUUycXlrQ2NFQjBGbA?oc=5",
@@ -17,20 +10,6 @@
    "tags": [
     "제주"
    ]
-  },
-  {
-   "title": "(참고) 미래 전력수요 전망 12차 전력수급기본계획 수립을 위한3차 대국민 정책토론회 개최",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wZUdROGZ3WEwxaVRIOGdYb0NRem9nNFdBWlFnUVFsZ245eGpESDNNM3BWNVBqUG9KTE1Zb2M5MHBZU0pTaHQ4b09wTHRjRjNCdW1xeUtmWkhaUEwzU0RPNUxFRE1ibEdiQjVESGFOSEh4NkZOOTdJNEZB?oc=5",
-   "source": "서울Pn",
-   "date": "2026-12-18",
-   "tags": []
-  },
-  {
-   "title": "전국 환경단체 “동복 LNG발전소 인허가 철회·불허해야”",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4TzVuNXBKNkRmQjFySG5mMGZUMVRPRkhYRlVKeGZQWkhMVl81Rkt3WFRsbVpUNDlhZkY0VW80MFd2a1hBZzFORXhhejZpdjdWR2RtV0lxMzBxLVk?oc=5",
-   "source": "KBS 뉴스",
-   "date": "2026-12-18",
-   "tags": []
   },
   {
    "title": "강원 동해안 석탄 화력 5곳 단계적 폐지…일자리 대책은 ‘아직’",
@@ -59,15 +38,6 @@
    ]
   },
   {
-   "title": "삼천포화력 폐지 지역경제 피해 최소화 대책 촉구",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxTzY3OHdRYlZINVpZTHhGRXp5X3ZKemZ4b29uNFRqM2V0YkhLSE05LVhFeDAtbkpJWktnUENBNWpfWjVtWDg0N1AwWXF0UmMxRm1nTWo5dURJbVdtWEpsa1FmR0ZqcDFtS0stMWRaQ2M0aU51ZnhhN3l4djE?oc=5",
-   "source": "고성신문",
-   "date": "2026-12-18",
-   "tags": [
-    "삼천포"
-   ]
-  },
-  {
    "title": "탄소중립 약속한 제주에 LNG 발전소 신설?...“정책 모순”",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RR01tLTFDYUZTUGhCYWVLX2E0cDZUZmxIMDJZVFRGaHAtZ202TTdpWHhYR0tVSWJveTBkLXQ4V3RYYWh5ZmdvMEtxeGo2XzdCYk9uRVpSX3Rua0NPS205ZS1WeV9Ra2FVdFA4?oc=5",
    "source": "제주의소리",
@@ -83,6 +53,15 @@
    "date": "2026-12-18",
    "tags": [
     "제주"
+   ]
+  },
+  {
+   "title": "\"통합본사는 당진으로\"..당진시의회, 터미널서 발전공기업 통합본사 유치 캠페인",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVZ3Qtc09vbEVwZzVOcWUzNWFzUlBZeURKUVBRRTJmTV85RU5oNHRhZHdCSlU5dWJXUF9BbE52YWgxaU1hU1pTMkxxQUk1aTRYS0t3RXFpNHp0MG1TZV9wWkRiUTJTeVlk?oc=5",
+   "source": "당진신문",
+   "date": "2026-12-18",
+   "tags": [
+    "당진"
    ]
   },
   {
@@ -143,18 +122,20 @@
    "tags": []
   },
   {
-   "title": "빨라진 탈석탄 시계, 발전공기업은 재무·고용 ‘이중고’",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4TldmNkZBZkxpaFZXVWZEZWxZRzIweHNPcHBvUEVSZEpPN0hGWGg1VWF1aWVKUXVxV2JxNW0tdDhvdDI2WVlFUlJtSUpmOWloT3NPRDlQWG9CTEJwem50OFlob2pGd1JLems5UQ?oc=5",
-   "source": "ER 이코노믹리뷰",
-   "date": "2026-12-17",
-   "tags": []
-  },
-  {
    "title": "에너지공기업 청렴도 여전히 '미흡'…'2년 연속 1등급' 남동발전 비결은?",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pVGNuY0pvZ09fWVpiUUtGMGlrVnhvVVRRRmtaaURpMEJhYmpZZUNRZ2k5Z19mUUVZMi0wUUk0amhlaE9Ha3QtbWtLXzJxcGc3YkQ2a1lFekowT2ZK?oc=5",
    "source": "뉴스핌",
    "date": "2026-12-17",
    "tags": []
+  },
+  {
+   "title": "부안군 축종별 협의회, 발전공기업 통합본사 새만금 부안 유치 캠페인 진행",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTnJWM1owZld2azM0WUVFQlJKTVdUbUZHeTF2WWZXMEhRVnZlWFFUTEd1X056d253VG1CWjRHZmU3eUdHSkNSb2JudE1rRl9haDdISU1kbnpncGNRWVJuRHBLWGxPcVhKaVZWVG9VV2g?oc=5",
+   "source": "산경일보",
+   "date": "2026-12-17",
+   "tags": [
+    "부안"
+   ]
   },
   {
    "title": "[탈석탄 청구서] 빚 많은 발전공기업, 민자발전소까지 떠안을까",
@@ -164,15 +145,8 @@
    "tags": []
   },
   {
-   "title": "[초점] '전력수급기본계획을 위한 원전 공론화위원회' 권고 내용 발표",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RbUZhTXZNYmhyNGI2d2VINjlGQWtnUVdqYTgyejlDME1IMEdyOF9DVXY5b3NBX0pwT1dkaUs5QXdzVDBpenVVMGswNFRia3dNZjNPLVRQS1Z3dVN3NTZXSzU3MjBtS1ByNDB1cWFqcEVfZw?oc=5",
-   "source": "에너지데일리",
-   "date": "2026-12-17",
-   "tags": []
-  },
-  {
-   "title": "2040년 전력수급 청사진, 내년 2월에야 확정될 듯",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GaXdiOGlOVHhhM0xvME44dkVtSkgyd19zVEZZdWhCaVo3NzU1Wmp3czlpTEV1UzVWak9VVG9kQzMxdVNTREg5Sjc2VlEwY3RoU1IyeHZpQU9VV2hCNWtodNIBYEFVX3lxTE5GaXdiOGlOVHhhM0xvME44dkVtSkgyd19zVEZZdWhCaVo3NzU1Wmp3czlpTEV1UzVWak9VVG9kQzMxdVNTREg5Sjc2VlEwY3RoU1IyeHZpQU9VV2hCNWtodA?oc=5",
+   "title": "원전 공론화위 '결론 없는 결론'…신규건설 여부 다시 정부 손에",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80S1pQamFlMWdZVUNLV3FkVFpnWjYzTWdXLTEtWk1zcEJBSTRUbF9VOEVZd2FpR0QtOWJTN2o1cHNWRVYtVGJaa0hoY19yX1ZPRlRNM1VKWVpIR2REQjladNIBYEFVX3lxTE80S1pQamFlMWdZVUNLV3FkVFpnWjYzTWdXLTEtWk1zcEJBSTRUbF9VOEVZd2FpR0QtOWJTN2o1cHNWRVYtVGJaa0hoY19yX1ZPRlRNM1VKWVpIR2REQjladA?oc=5",
    "source": "연합뉴스",
    "date": "2026-12-17",
    "tags": []
@@ -197,6 +171,39 @@
    "title": "2040년까지 석탄발전 60기 폐지…LNG 발전소 등 대체",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oRXAwLWhSNklBcDgyd01NVFNTeEo3cnZJMnZZLTBfY3BzdzBsOVUxekhaN1RIUGU4aU1SWDVsU3Z4b0N4VGQ4R3hNQXM5LThWb1VwX0NJWUxYQdIBX0FVX3lxTE9GMXBfYlZkRHVmZjUtZXJfWGVUSDJ1UnhUdjB3OWJmcWdBOHJReGstRjRYb0FoNkhFYzUwVXpLQllIVTRBOTFydEppSDFteWZCbXV6LWV1cHFqMlhlcEJF?oc=5",
    "source": "경향신문",
+   "date": "2026-12-16",
+   "tags": []
+  },
+  {
+   "title": "석탄발전소 폐지해도 송전망은 남는다…기존 발전부지 가치 재조명",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UUkRZSFUyTjdBUW1IWnNNRWIwLUNqQ1hJODhuU0RZbkxna2d0S2ZTSC1IRmV0bUJLaE8zUGxuMF9nSVZKVlp4ZmlkUy1sZzh1dEdFdUc1QVpIcXNvclFXTUFEZWpTNHVl?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-16",
+   "tags": []
+  },
+  {
+   "title": "SGC에너지, 군산·서천 학생 74명에 장학금 6,850만원 전달",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXbTZqeUhSZFJaVkZ3cW1GNVV5RWU3XzJhWENHQTdtZDBhQ2lvTUg0Q1NEUGJfcW1NV1JFZjdLWHpIWVg5RXFhbmUtR3FwTzd6WU85cERWX2VSTF95SGh6YlV4ZWxhZ1dXZE8xdE1lYjnSAXBBVV95cUxQV202anlIUmRSWlZGd3FtRjVVeUVlN18yYVhDR0E3bWQwYUNpb01INENTRFBiX3FtTVdSRWY3S1h6SFlYOUVxYW5lLUdxcE83ellPOXBEVl9lUkxfeUhoemJVeGVsYWdXV2RPMXRNZWI5?oc=5",
+   "source": "전라일보",
+   "date": "2026-12-16",
+   "tags": [
+    "SGC에너지",
+    "군산"
+   ]
+  },
+  {
+   "title": "SGC에너지(주), 지역 인재 육성 장학금 6,850만 원 전달",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkNzhCLXlyVUEzVzNNYWFmZ2ljWW0xb1ViMTJrUm4tbHFRcU5kZlRUYnNtM3hocl9MTnhTVzQtcUZsNUlUckhaUlNJMFItcXNtQTB2NlNhRTVjX3dyNHQyUlV4b1h0QQ?oc=5",
+   "source": "전민일보",
+   "date": "2026-12-16",
+   "tags": [
+    "SGC에너지"
+   ]
+  },
+  {
+   "title": "남동발전, 공기업 최초 2년 연속 종합청렴도 1등급 달성",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNl9yYm1EbTZnYmxnUGkzOUtuWjUxZTlmU0gxVzdacGhZM3lZdThtT2xlLTBCZ2ZqcjRxWmxVcFdfN3BlRkhPU19wV3k3dV8zdGNPTlFtbnVBTUNpOUU1WWhHMDAyMHAwajlJLQ?oc=5",
+   "source": "투데이에너지",
    "date": "2026-12-16",
    "tags": []
   }
