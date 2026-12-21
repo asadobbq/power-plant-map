@@ -1,7 +1,14 @@
 {
- "updatedAt": "2026-12-20 09:17",
+ "updatedAt": "2026-12-21 09:50",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
+  {
+   "title": "RPS 15년 만에 전환…한수원 등 발전 6사 셈법 바뀐다",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKMmN4R3drTlpDakFybzctODVwZkhPVDRjZFdvQTBBRUJzbHB3emI1MVFfem9EMGUzLVVQRXhMQUVVUThKRmFic0VJLU5MYVEyR256dkZKaDFIZWZ0TGNKT0RsWjU?oc=5",
+   "source": "에너지안전신문",
+   "date": "2026-12-21",
+   "tags": []
+  },
   {
    "title": "[현장] “재생에너지 100% 선언하고 LNG 발전소 승인?”…제주 시민사회, 사업 철회 촉구",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fM2FNMHJBYTJjSnZkd1FOc0hJck56WWI1anVkUUU5dV9YczZQNmFnazk0eGo1UXh6dEczNzVpVGJxWjFWUnJqWldKWTF5Q0haN0tXdDYxQUFZYl91MTBoQUUycXlrQ2NFQjBGbA?oc=5",
@@ -122,19 +129,12 @@
    "tags": []
   },
   {
-   "title": "에너지공기업 청렴도 여전히 '미흡'…'2년 연속 1등급' 남동발전 비결은?",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pVGNuY0pvZ09fWVpiUUtGMGlrVnhvVVRRRmtaaURpMEJhYmpZZUNRZ2k5Z19mUUVZMi0wUUk0amhlaE9Ha3QtbWtLXzJxcGc3YkQ2a1lFekowT2ZK?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-17",
-   "tags": []
-  },
-  {
-   "title": "부안군 축종별 협의회, 발전공기업 통합본사 새만금 부안 유치 캠페인 진행",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTnJWM1owZld2azM0WUVFQlJKTVdUbUZHeTF2WWZXMEhRVnZlWFFUTEd1X056d253VG1CWjRHZmU3eUdHSkNSb2JudE1rRl9haDdISU1kbnpncGNRWVJuRHBLWGxPcVhKaVZWVG9VV2g?oc=5",
-   "source": "산경일보",
+   "title": "정부 탈석탄 계획, 영흥화력 5·6호기 폐지 무기한 연기 우려",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4SUtQU1Z1bm9sT29nUldvNXoyTnU4NEdxZmFpay1fVnBLQVBmNDBVZy1rcUdjQW5MWXhpaE4wU0RCZURVdlZGZ1F1UHdrOHpIR1JmdjBIZWRpdVZaUkJxeWNKcGdrOG9GcUxzU1phcHM?oc=5",
+   "source": "인천투데이",
    "date": "2026-12-17",
    "tags": [
-    "부안"
+    "영흥"
    ]
   },
   {
@@ -145,11 +145,13 @@
    "tags": []
   },
   {
-   "title": "원전 공론화위 '결론 없는 결론'…신규건설 여부 다시 정부 손에",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80S1pQamFlMWdZVUNLV3FkVFpnWjYzTWdXLTEtWk1zcEJBSTRUbF9VOEVZd2FpR0QtOWJTN2o1cHNWRVYtVGJaa0hoY19yX1ZPRlRNM1VKWVpIR2REQjladNIBYEFVX3lxTE80S1pQamFlMWdZVUNLV3FkVFpnWjYzTWdXLTEtWk1zcEJBSTRUbF9VOEVZd2FpR0QtOWJTN2o1cHNWRVYtVGJaa0hoY19yX1ZPRlRNM1VKWVpIR2REQjladA?oc=5",
-   "source": "연합뉴스",
+   "title": "부안 축산인도 “발전공기업 통합본사, 새만금 부안으로”",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4d3ZYRmU0QVZsT2F4M0YyQTE3ZHF5VndjMVZZazNPTDNIRk1ZV3VOV3UxNDV2Nmc4akoxMVMtY2dsYTRaS2V5akJZb2FNcEpTVlFTZGpsSVM3eWg3enRPN2I5bkhjbV8yUkxfM3RLc1TSAXBBVV95cUxQOHd2WEZlNEFWbE9heDNGMkExN2RxeVZ3YzFWWWszT0wzSEZNWVd1Tld1MTQ1djZnOGpKMTFTLWNnbGE0WktleWpCWW9hTXBKU1ZRU2RqbElTN3loN3p0TzdiOW5IY21fMlJMXzN0S3NU?oc=5",
+   "source": "전라일보",
    "date": "2026-12-17",
-   "tags": []
+   "tags": [
+    "부안"
+   ]
   },
   {
    "title": "하동군, 석탄화력 폐지 앞두고 양수발전소 건의",
@@ -182,16 +184,6 @@
    "tags": []
   },
   {
-   "title": "SGC에너지, 군산·서천 학생 74명에 장학금 6,850만원 전달",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXbTZqeUhSZFJaVkZ3cW1GNVV5RWU3XzJhWENHQTdtZDBhQ2lvTUg0Q1NEUGJfcW1NV1JFZjdLWHpIWVg5RXFhbmUtR3FwTzd6WU85cERWX2VSTF95SGh6YlV4ZWxhZ1dXZE8xdE1lYjnSAXBBVV95cUxQV202anlIUmRSWlZGd3FtRjVVeUVlN18yYVhDR0E3bWQwYUNpb01INENTRFBiX3FtTVdSRWY3S1h6SFlYOUVxYW5lLUdxcE83ellPOXBEVl9lUkxfeUhoemJVeGVsYWdXV2RPMXRNZWI5?oc=5",
-   "source": "전라일보",
-   "date": "2026-12-16",
-   "tags": [
-    "SGC에너지",
-    "군산"
-   ]
-  },
-  {
    "title": "SGC에너지(주), 지역 인재 육성 장학금 6,850만 원 전달",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkNzhCLXlyVUEzVzNNYWFmZ2ljWW0xb1ViMTJrUm4tbHFRcU5kZlRUYnNtM3hocl9MTnhTVzQtcUZsNUlUckhaUlNJMFItcXNtQTB2NlNhRTVjX3dyNHQyUlV4b1h0QQ?oc=5",
    "source": "전민일보",
@@ -201,9 +193,16 @@
    ]
   },
   {
-   "title": "남동발전, 공기업 최초 2년 연속 종합청렴도 1등급 달성",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNl9yYm1EbTZnYmxnUGkzOUtuWjUxZTlmU0gxVzdacGhZM3lZdThtT2xlLTBCZ2ZqcjRxWmxVcFdfN3BlRkhPU19wV3k3dV8zdGNPTlFtbnVBTUNpOUU1WWhHMDAyMHAwajlJLQ?oc=5",
-   "source": "투데이에너지",
+   "title": "남동발전, 공기업 유일 청렴도 1등급…2년 연속 최고 평가",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QQzZLSnZfcGJGcHpleXMxSFNjc0xidTZBOWI2WW1reERkRlBiVmh6UUw5YjBDRFhjeGI0LTZxUDRvUGZpdG5EMDNLRXhadDBFYzJldkoydDBYNnp5?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-16",
+   "tags": []
+  },
+  {
+   "title": "남동발전, 공기업 최초 2년 연속 청렴도 1등급",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fTTlla2dZVEt5Z2tqSjdUSEhDQmtDRjBxaFhLM080d2tkU2VXZVhNSXc3UW1FTXE1NVlqVEMyN0k4cUFZZDhLZkpqVjZ2TEtGVHNWT0hSQXE1Mjk3ZzVHQXVtVGlDMW1ZNEdCZNIBcEFVX3lxTE83Y19WMnJRSGlyY2Q1Mnp0c3JFdU1rQldkbE9YNWJMRVl5d0NyeUJUSE90TllPOFBNOC1KR0pkeVVBUDV5czl0enlmTmNlUHhxZk1HU2F1bzVmRk5zbHp1TnI5S29kOWZtQlJKRGYwOEI?oc=5",
+   "source": "전기신문",
    "date": "2026-12-16",
    "tags": []
   }
