@@ -1,25 +1,69 @@
 {
- "updatedAt": "2026-12-23 10:52",
+ "updatedAt": "2026-12-24 11:03",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
   {
-   "title": "당진·보령·태안, 발전공기업 통합본사 충남 유치 공동 대응",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91SUdTOHBVNzYwMjJzS3hlajBackRPU1Y0V0ZFYk5UUlh1ampEYkRENkxyY0pGWktlMHd5Y1l0SjJTWTd5aEFfSmZseHRLdk1falhLOTVYT2NmN2EwRUhxQm8yVnU5MlNfbTNuT2JTRDY?oc=5",
-   "source": "신아일보",
-   "date": "2026-12-23",
+   "title": "정부, 2040년 전력수급계획 내년 1월 정부안 마련",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JUXE0YzRLSHZDOWo3ZHpWLVNTcktmMTNNWlIwcXJQSFFuNGFzWWFKeGVIQjVLX0pZVWJTamo2ZkRMOFdSczVDOG1yVQ?oc=5",
+   "source": "재경일보",
+   "date": "2026-12-24",
    "tags": [
-    "태안",
-    "보령",
-    "당진"
+    "부안"
    ]
   },
   {
-   "title": "당진시, 국회서 발전공기업 통합본사 충남 유치 한목소리",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JbkFDTUF4NFpidXI3LXBXVERsT0dGcDdZN0dPd3VMNDk3RUdnTm9QblpQdzdYRFVKZ2VjVFhvSGp0ZFZkc3RqNVBtaDc1MGZSdFBUcGwtT0pKYmVjWnRDcS10cW1PbGpD?oc=5",
-   "source": "당진신문",
+   "title": "남동발전 영흥발전본부, 영화로 지역주민과 따뜻한 연말 보내",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KcERacG9nQ3Y0MVlzWVVFWE00Yk10QTRGTHc1ZjJSRXFucWhEc1g5RU5DYUw3Tk85NlRTZXZjNktueWRzTjhjREh1UnQ5YVZ1VUN1VUFUMFJ1LTJyOEF2N1JXYml0aE41QVR0bQ?oc=5",
+   "source": "에너지타임즈",
+   "date": "2026-12-24",
+   "tags": [
+    "영흥"
+   ]
+  },
+  {
+   "title": "영흥화력 폐지 앞둔 옹진군…지역자원시설세·주민지원사업 어떻게 되나 [탈석탄 시대, 인천은 준비됐나②]",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iVV9sSnJfeXB3ckN0dWM1eS0yWlpvNGZKV2g1NWdEQXh4S3JfU3NHMDczTUs2NjJVLXVtM2NySWF4SXVaLTFMenFzaTZOeVVwaUFwM3ZtaE1iU01YTmtn?oc=5",
+   "source": "자치의정브리핑",
+   "date": "2026-12-24",
+   "tags": [
+    "영흥",
+    "인천"
+   ]
+  },
+  {
+   "title": "영흥발전본부, 지역주민 600여 명 초청 연말 무료 영화 상영",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94S1RzalVSTGRhYzVTUHppcXVQeUoxUDVTdHVBcGZpMFNBTXNsSVhpZnR5UWxtZGlTM0Y5VUk0NVJKd0dxblMtMDBCZ3NzU1dhUDFBMDY4NjZpXzV4Zzl2V1FR?oc=5",
+   "source": "livesnews.com",
+   "date": "2026-12-24",
+   "tags": [
+    "영흥"
+   ]
+  },
+  {
+   "title": "핵심기관 놓친 울산…발전공기업 통합본사 더 절실",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uOG9HUHdOS0JtcC1QYzhnWVlFQm9Cb0dQQXRweDdCbTdmYkRhLWJ3UzZvWDlEajJ3MGlNcXN4TTQ0NHlQanhPM1J6SHB5OTVfY3BWR1U1VWlmMWNoMjdhZWZiLTgxTHU4OEHSAW5BVV95cUxQQllvZDJLZFhCZFAzdnFWbTg0MTd0Y3pKNUZRVkQzWTlQVTF2d3RLSjROVGZMazZJSlNqTXFRVklUd3c1RmxPY2dCSFhyMzcxS2NPNkRoTnJsa3o5TTB6LW1UNUcwYzFIMUNVVlF3QQ?oc=5",
+   "source": "울산매일 - 울산최초, 최고의 조간신문",
    "date": "2026-12-23",
    "tags": [
-    "당진"
+    "울산"
+   ]
+  },
+  {
+   "title": "드디어 탈원전 종지부... 원전 얼마나 더 지어야 할까?",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3c5SGN1LVphV3pZY1ZCZ3AzUFJ0b0FVRkI3ZDVaejhRY05zeTF2SzFuanhyWUFwN0M5aFgzS3pIMDFvSUVUN2cwcDRsQmUzUTc2MmM0ZEZKNmQ5RHIwN3FOcnpUY3NHdmJ0cm1zWkNxYk1fOHF1Nkt5Z1ZKNExMNWRvZmlydw?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "2026-12-23",
+   "tags": []
+  },
+  {
+   "title": "당진·보령·태안 뭉쳤다…발전공기업 통합본사 충남 유치 총력전",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12TS10bXNBaDE5NDN5ZV9BNzJGZFNpUHJnT0dKTlZJcFV2WXRLbG5hSmpuQmNPallXYmZha2VYYWRnLXFsQlJSVHBpSlZRbGJaTE45Y29faVBZSjdkNmZFX2E2bTM?oc=5",
+   "source": "매일일보",
+   "date": "2026-12-23",
+   "tags": [
+    "보령",
+    "당진",
+    "태안"
    ]
   },
   {
@@ -28,9 +72,9 @@
    "source": "신아일보",
    "date": "2026-12-23",
    "tags": [
-    "태안",
     "보령",
-    "당진"
+    "당진",
+    "태안"
    ]
   },
   {
@@ -39,17 +83,6 @@
    "source": "연합뉴스",
    "date": "2026-12-23",
    "tags": []
-  },
-  {
-   "title": "‘석탄화력 절반이 충남에, 통합본사도 충남으로’ 태안군, 보령․당진과 국회서 원팀 충남 총력 결의",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcFZmWVJQWk8zZlE2dkVyNk9BSC1oa0J0UGM1N0lPbjJNTjhqRHludUJyajhRN0hWSnQ5dXR3MUEwcHhYX3ltZ09jSFpLdnNlQnNjSlM0akZRNlcwaXgxTnNyMWdFbzRKa2c?oc=5",
-   "source": "의정일보",
-   "date": "2026-12-23",
-   "tags": [
-    "태안",
-    "보령",
-    "당진"
-   ]
   },
   {
    "title": "강릉안인화력 폐지 손실 최소 1조원…인구 유출도 불가피",
@@ -76,6 +109,13 @@
    "tags": []
   },
   {
+   "title": "발전5사 노조, ‘통합 발전공기업 입지선정 논의, 실질적 참여 보장하라’",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41TDIwRWlGNTRsbngtYlo4VkZvMnMyRHktRnlpWHVEeWcwUlAwanZKaGwxM1FJaHl2TklGbE1oZlhmM3BuTERlOFR3QTl6S21DNGEwV05hcXo5cUlYT1pHU1dzTElWc3NfQ0pIa9IBcEFVX3lxTFBOSHVWQkpwSFdoV01yNHFNNVJaSTNPTXhCZ0lZcU5uMnQtU3BQWGduVE1BZllXd3Fvdjh6MUE2QTBGdVFJY1Y2aXQyTFhwV0x5TGM2SkdSZmJPNzU1QV9MUHZYRnpaVnVzTWR6dlFHX1g?oc=5",
+   "source": "에너지플랫폼뉴스",
+   "date": "2026-12-21",
+   "tags": []
+  },
+  {
    "title": "보령시, '석탄화력 폐지 대응'... 대우건설 등과 수소·재생에너지 협약",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51OFN6TzBzblkzWFItUzZvTnpTVk13dGNxcjJGeGh2dWpPS09oemNLN3FvQVZSMVNLQXJyZmg3NlNERDNWVXNnUjJJZ0h6Um9DblNEZko4SG5VUTFseGlPbFJ6UjY2WDZDVlYwZGFSd1TSAXRBVV95cUxQbjdlM0g2SVNYbFpOblVPaFJPb2FaWHVWLUJXS0RYMU1HTW1sVTB6Q1RFQjM5c0R5QW1XVE9ZdjFJT1liYXJyUVhZVVFjaUNaV1ZXTVFfcDA2d2lzdFhjSTRSZmNiT09IaS1BV24zT3R3emRnVw?oc=5",
    "source": "뉴스워커",
@@ -85,11 +125,13 @@
    ]
   },
   {
-   "title": "(참고) 미래 전력수요 전망 12차 전력수급기본계획 수립을 위한3차 대국민 정책토론회 개최",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wZUdROGZ3WEwxaVRIOGdYb0NRem9nNFdBWlFnUVFsZ245eGpESDNNM3BWNVBqUG9KTE1Zb2M5MHBZU0pTaHQ4b09wTHRjRjNCdW1xeUtmWkhaUEwzU0RPNUxFRE1ibEdiQjVESGFOSEh4NkZOOTdJNEZB?oc=5",
-   "source": "서울Pn",
+   "title": "LNG '청정연료' 아니라면서, RE100 공언한 제주에 왜 짓나?",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9idGF4cXdFeUx0TEJmNWpXNE9QR183X0VCaFlleEV2b29qTnlHMjNaLV92TzBJb3FZX1Z1NWdIYVBCVWZIZXlFdGZMcjFYSkNFVThnZmdFTUxqQ3BSV2tZblFhWHlPdGZPZ0QwVWNn0gFyQVVfeXFMT3pvaXpwbmVCd2lBdVkzcUZFcFRMVU03SFA2V1Z6UnlITGtBOG1IRUJhaDJRSjdpQTVaamtsblQ0X2lQZS1KR3lCblhxbTcyR1VYdUV5ZWtuRGlvNWYxMUd0S2RuU3BqV1BSd0xkYmxXbkR3?oc=5",
+   "source": "뉴스펭귄",
    "date": "2026-12-21",
-   "tags": []
+   "tags": [
+    "제주"
+   ]
   },
   {
    "title": "전력수급기본계획 원전 공론화… 재생에너지 보급 실적, 원전 비중 재검토 기준으로",
@@ -134,15 +176,6 @@
    ]
   },
   {
-   "title": "탄소중립 약속한 제주에 LNG 발전소 신설?...“정책 모순”",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RR01tLTFDYUZTUGhCYWVLX2E0cDZUZmxIMDJZVFRGaHAtZ202TTdpWHhYR0tVSWJveTBkLXQ4V3RYYWh5ZmdvMEtxeGo2XzdCYk9uRVpSX3Rua0NPS205ZS1WeV9Ra2FVdFA4?oc=5",
-   "source": "제주의소리",
-   "date": "2026-12-18",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
    "title": "제주 동복리 LNG 발전소 건설 논란…시민사회, 재생에너지 100% 정책 역행 비판",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ybnd0d2FaLS1SVzJwX3BXbWEweXA0VDZDN3pIaXVkd0Nna3BTbFJZUG9VR3NVZmUxOE4wSzFuWG51RVNjYTRpMk96ZDRoYlR3bFUwcmI4MkFLRjRJS0QzSlNpWEFMQlh4RmfSAW5BVV95cUxQQmpkc1RBVG1nemRnR0U4YnZjYll0VXdhejJCQ1pvLUpCcXdnaEdQcFV5dUhXWU04MGpnbzFja095RVk3cVVJeHR3MmlSTzkxaWItOXMyXzZ0ZUZrNFVFZ3A4OGpyRFF1TzJfSlJiQQ?oc=5",
    "source": "제주뉴스",
@@ -169,13 +202,6 @@
    ]
   },
   {
-   "title": "남부발전, 발전소 주변 지원활동 ‘앞장’…취약계층·어린이에 월동물품 쾌척",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tMjQ2RHB2THNxcHNmSWhXT0dxQTNRNzU5Y0xRZjRtQ0lNX3RscEx2Y0pycVZNUV9OdXFGd0tYMlZvVGpvWmkxX0Y4bXlacHJteUJXUlBFdi1QbUxEWUJ0REJsT0N5ZGFMRW1YcNIBcEFVX3lxTE9GanNuR1BWcFUtU2FYZlRPQTZWaC1UUlRSR0xOSWlLcXFpQ2lKME5fNXpoZEdIRWNuS0xkOUd6eU8tbmxLU0tHZVE2UUpHbVFvckRFWEx0SUFUVmY0WFdMdnRwNi1Nb3gwSGZ1QU5obGg?oc=5",
-   "source": "에너지플랫폼뉴스",
-   "date": "2026-12-18",
-   "tags": []
-  },
-  {
    "title": "경남 건의 통했다…하동·삼천포 석탄발전소 폐지 시점 늦춰진다",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sOFN6ak94eTZTekJIQnlibmRYZDItVGROUzlKNG54eURQd3BSdk9zSFVTQzdhdlJpWFZObWRtbG5iM0k5WXdQNVgzcmx4aUx2SWNfWlBPV1hKNnZ3WUQwZFBpZnY0aGE4QWotX1RR?oc=5",
    "source": "미디어인뉴스",
@@ -193,27 +219,6 @@
    "tags": [
     "고성"
    ]
-  },
-  {
-   "title": "경남 석탄화력 폐지 시계 늦춰졌지만 지역경제 전환 서둘러야",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xcmlwY09jN2s5emwzNEdqaWo1XzJib3pDcUd3X09oMFo2bTBwRER2RlRIaDRvYkV2aVN5TlhOXzJuQmpLem9CYkJlVkFkTmJ5ZVVORVJtbTRkakhOd093MFlUSlpqNmla?oc=5",
-   "source": "뉴스경남",
-   "date": "2026-12-17",
-   "tags": []
-  },
-  {
-   "title": "[초점] '전력수급기본계획을 위한 원전 공론화위원회' 권고 내용 발표",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RbUZhTXZNYmhyNGI2d2VINjlGQWtnUVdqYTgyejlDME1IMEdyOF9DVXY5b3NBX0pwT1dkaUs5QXdzVDBpenVVMGswNFRia3dNZjNPLVRQS1Z3dVN3NTZXSzU3MjBtS1ByNDB1cWFqcEVfZw?oc=5",
-   "source": "에너지데일리",
-   "date": "2026-12-17",
-   "tags": []
-  },
-  {
-   "title": "[석탄발전 폐지 로드맵] (2) 용인 반도체 클러스터 LNG 등 대체발전소 건설 속도 관건",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1TjJnWGItMS1tV0o1VFJ5c3UwbUEtRHhFRWRnXzFjaFhvam0yNEZMb29tNVVjbEhraW84OEN5UGJWUFQtSUU2ZmYwN1JfZVdsUGNVZUJPc3V3QnptOERvUGg5Q0xQaVhyV3pua1dsS0FCZFdu?oc=5",
-   "source": "대한경제",
-   "date": "2026-12-17",
-   "tags": []
   }
  ]
 }
