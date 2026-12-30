@@ -1,15 +1,55 @@
 {
- "updatedAt": "2026-12-29 13:04",
+ "updatedAt": "2026-12-30 11:19",
  "note": "구글 뉴스 검색 기반 자동 수집(제목·링크만 게시, 본문 미복제). 기사 내용·저작권은 각 언론사에 있음.",
  "items": [
   {
-   "title": "한국생활개선당진시연합회 연말총회..우수회원 8명 표창·발전공기업 이전 결의",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCbF9YZWhidGdBcW11d3hRZGVjdGoyMGdOMDJXNlV6RDQxM2JjMGF1ZmZnSGMtZWNRT01xVjZpcWp1RTZnMkI3RFhkVUpOMGNBQzEtVmtybXQ5UFpyckxmN2xOQ0NvRzBr?oc=5",
-   "source": "당진신문",
+   "title": "남부발전, 공기업 최초 AI 특화 데이터 관리체계 구축한다",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Rbzl5UnRIOGpjV1lTaFYxdlhaMzlFaVBWRHFlNFhMYk9FUWhNcDkwZ0tSQ3ZFUE1VNHBIZENxdkNfRjJ2a25ZRkE2VnV6NnYxcDVTM1pERHgtNnFoNkJZc1pSdXAzbVNYX0VFM01MYk9rZw?oc=5",
+   "source": "에너지데일리",
+   "date": "2026-12-30",
+   "tags": []
+  },
+  {
+   "title": "남부발전, 공기업 최초 AI 특화 데이터 관리 체계 마련",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRkdLSUZKUVJkX0xsM2FQUElSQXZFR1FZYnhMbDNSMnFVcXlQVkFDaUFnUkw1Q0lDZk5DTUtMdlJqWmZ4TFJwNk1nSExxNy1ob0FGQnhybHpWeVI4eXlMcUo4SmdhZGJraTZmUURsbEVEY2wtalJLNFdIZ3hpVWgxZFBMWWRfdVRWQ1FZcmdMS0lsUmRSVEdnVWdFYmNid1pDTDkxTHVRSnJsMVZMcjlYNUVZN1dGN1RHZEx1dXJaWXhYTWZJcWdMZlJVTVYycl9QMlA1ZjBkd3cwdkFiLXlNT2xEYVo1YzZSNUtPSnlrc2FmQmFuQ1FncEpfalZJd0dia3Ew?oc=5",
+   "source": "데일리안",
+   "date": "2026-12-30",
+   "tags": []
+  },
+  {
+   "title": "발전공기업, 연말 경영 성과 점검…인권경영·업무 혁신 강화",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDZFFFZHhmV1hINUNHVjJTZTE3emc4UHQ4dUloLVZYcWNIeV9aNEJhay04UkdxbDhZMks5QXBudk5EelRSM2RpQXIxaUxaMEhFZGVGa0NtSjNFdm1VRXItLUJ1NU9MYWRKTFBVS3lwdWjSAXRBVV95cUxOUFZyM0RKMTQ1LUoyNHVVaU9tT2pnYlZtS2ZnN0c3aUEtd2RfTU9aTWtrNDFIck1SMUJjTWhDRTB1M2F5aWZFMjZYTzJCeDV6MC01Q3ZmVkVRc2tJMzAxMzQzaWZET2hlN05FUGt2a2t5R0NPRA?oc=5",
+   "source": "주간한국",
    "date": "2026-12-29",
-   "tags": [
-    "당진"
-   ]
+   "tags": []
+  },
+  {
+   "title": "민주당 경남 청년의원들 ​​​​​​​“발전공기업 유치 협의체 구성해야”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yR2p4eHZuTXZEMWIwWlBmSGdmeVFjVW55bDcxZTE2YURxQ1FUREhMZXZtZnRPY19IaXJqZENfajloTWxObXRpSFhnRXNOT3pZdmJYcW5MZlZiNm5hQjZ6OHl1V3lMZElPd3BJ?oc=5",
+   "source": "경남일보",
+   "date": "2026-12-29",
+   "tags": []
+  },
+  {
+   "title": "(참고) 미래 전력수요 전망 12차 전력수급기본계획 수립을 위한3차 대국민 정책토론회 개최",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFUyZnFMd1FNVU54N3hiTi1oMmo1QjUyV2tpZ0x2UkpOVE9LTUk2d3pkU3MxMjAyd3NwUnJzMWhpeUFrYWVZcHp6bWFVZndMTWZ4VnhXZlhJaVVJMERlYUpzZnIzSVM3ZmphalVIOWF4QzBJLVJuTUFDejk5VkVEZDdXeDlZVXAwaDVn?oc=5",
+   "source": "서울Pn",
+   "date": "2026-12-29",
+   "tags": []
+  },
+  {
+   "title": "[EE칼럼] 대한민국 전력수요 전망의 사각지대, 열에너지",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVXJFWlpXNzdLSFBuTEhNcTZiNzlUdmRXRUROVjhjSjFkaURwWTBGcU84dE9EblcxdWpMTWVmVEx4NVoxZXNvMzh6VlM5RXZMNGFYUjktUU00VGJ0YkE?oc=5",
+   "source": "기후에너지데이터뱅크",
+   "date": "2026-12-29",
+   "tags": []
+  },
+  {
+   "title": "장기 전력수급 계획 수립에…친환경 전문가 입김 세진다",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pNTlPUjhfSWJObm5zY1k1TlNlMndaWUVnM0wxVkZJN015RDhOZXpBWmpFV1RCdXdkWkJIR3NDRWtvbGFxWFhEZHhOZlVwRnNTdGhKNmtQdHNSYm56VWdTeHNxel93ZzUt?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-29",
+   "tags": []
   },
   {
    "title": "태안에서만 13조 피해…충남, 석탄발전 전면 폐지에 비상",
@@ -18,24 +58,6 @@
    "date": "2026-12-29",
    "tags": [
     "태안"
-   ]
-  },
-  {
-   "title": "당진시 노사민정협의회, 석탄화력발전소 폐지에 따른 노동자 대응 방안 모색",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Pa20zZXlRZXJDX3IzeWx3VGszeEZacWtEOXpFcXczcDBwQW1nakpYc2NFNEhOSzZDTUJZM1BGSWphRWp2dkVFdTNRTGNhVU5FbWNFUklPTXMtMG9wVlFJQUlTZXFCU3I1c2FHMNIBcEFVX3lxTE95TVpZX2ZNMDZ6NUVRbWhhMl9hYl9ZWjVkSnk1OVNtXzVCS1F5UEZHMFVraWo3TGZkaUg4ZEdlWWxqcWRtOWNSSnZyNm1ZT3k3bkl4WHFiRkV3SXZfVUNRbzVuQXQzMy1BeloxUW1GUlQ?oc=5",
-   "source": "더최고신문",
-   "date": "2026-12-28",
-   "tags": [
-    "당진"
-   ]
-  },
-  {
-   "title": "당진시, 석탄화력발전소 폐지에 따른 근로자 협의체 간담회 개최",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12czB6NjV6R1hBUHNSaklEM01MSWxiajFoTUx1WVdlM0x5TVJNSnJOVHFjWU4xV0xteTlMMkZaS0ZZYklOUzF4OHFYdWgwUnNHdERSU25uQ1l2blJlbkRBVkFzbEVZQ0VkTkNBUmdB?oc=5",
-   "source": "뉴스타운",
-   "date": "2026-12-28",
-   "tags": [
-    "당진"
    ]
   },
   {
@@ -48,18 +70,29 @@
    ]
   },
   {
-   "title": "발전공기업 통합본사 유치 ‘경남 홀대 해소’ 카드로 부상",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OaFhmRHUtck10OWt0dW9vb093R3BFNV95cUYzNnVhd1ZydUI2N2xDOWJmdnJOakRTQU1FU200STRZTFpQS2s1WjZSVTUtV0tnT0tBa09hWE1XV0dYTGNJMHc0em5LSHZKVWVR?oc=5",
-   "source": "경남신문",
+   "title": "석탄화력발전소 폐지 따른 고용·근로환경 논의…당진시 노동자 협의체 간담회",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KMjFEdGNMZWZEVjB5NEc3ZHE0QUlWbFZERmJvTjhMdjEtYkROTGlSSjg4enZsSzZlOVduM05jalJsaFFTaFBneFNRSWhlVk9WSzllOWRodTh0TWlfbGc?oc=5",
+   "source": "타파인",
+   "date": "2026-12-28",
+   "tags": [
+    "당진"
+   ]
+  },
+  {
+   "title": "정부 공공기관 이전 경남 배려…발전공기업 통합본사 유치로 이어질까?",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDTnlJeU1rRGtieEpSZGJVSlRNa09rS1JJOFlJTjFVTGVBQ3MwaGNkakFSS3MyZnBYNk1ISWFhLThZYk5FQ01xalZkVTJhVXFrNUVjLTU2ZklXSEprWkx2RWtGWlFsUGFfNHc?oc=5",
+   "source": "경남도민일보",
    "date": "2026-12-28",
    "tags": []
   },
   {
-   "title": "통폐합에 기관 더 줄어..'발전공기업 통합본사' 관건",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82MmViVFVodzFEb2hTa3dJWXFnbl9Tc2dmOWk3TUd5N3BJalNubUJnRlNvUnA2WElzaWNUR0dfdmJhLWdjWl92RVdMRklNWGw5WGhoempNY3dJWUlSWHJfbGFSSHNiLW1ienc?oc=5",
-   "source": "투데이서경",
+   "title": "당진시, 석탄화력발전소 폐지 따른 노동자 협의체 간담회 개최",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yOWtrSm9udUZQOGpITzBQX2c0WkZZZlFpNTZRMmhuRlFpX21KbnF2R0VNU2p4SnZFVTJtTFV1N3gtUy1sSkdRdGxYdGlMbms0SEhkMWp5VVZ0TWhFYkZoemdXV2JkelNxX01KWjMtRDDSAXRBVV95cUxNS3l5RTFOcmNEV1ZaWE1kVm1WeE5jMXdBVzNPZ1NXdVgwejJ5ZWctOWtIRkNOQUd5b25JV2lsUUNNdDVfSjhoUHZCQkRpOW82Qlg0NThFcjB5UDBxUXlYT3hFVi00Z2NRb2E3Tm52LVZjLXpPMw?oc=5",
+   "source": "뉴스워커",
    "date": "2026-12-28",
-   "tags": []
+   "tags": [
+    "당진"
+   ]
   },
   {
    "title": "충남 또 전력 희생양 우려..당진 등 석탄화력 폐지 부지 특구 지정 가능성",
@@ -71,10 +104,17 @@
    ]
   },
   {
-   "title": "[인터뷰] 남태섭 전력연맹 수석부위원장 “통합발전공사, 에너지 전환 위해 정부 출자·특수채 발행 필요”",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VNHhHXzhNek5jZ1J3WDZCQ2JTUDdNOU1IaEF4SXp0clBZQzBPR1BYMG9mNElYbW5sQVNMMTNzOHljNW9hNkNBQ1R3V082UkxheUI3Uk1lLWYwSlhDbHc?oc=5",
-   "source": "기후에너지데이터뱅크",
+   "title": "홀대론 충격 경남, 발전공기업 통합본사 유치 현실적 대안 급부상",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FZXdfR2dMLXRfbmsyQlJMWTBGdFBkcjJKQ1ZBOHJYbnVQaTM0OS15RUd3NzNRNzR6aFp2TC1kUDNSRGg4dGNlVWZVekh0cHFrWHlUSjNSZnZYeFJDRFhldDFVNnV5eDQ0QTZ0MUt4alVvWW9HZ0RfUQ?oc=5",
+   "source": "부산일보",
    "date": "2026-12-28",
+   "tags": []
+  },
+  {
+   "title": "장철민, 발전공기업 통합본사 충남 유치 제안…“충청권 함께 힘을 모아야”",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TOTNTRmQ1MllNZ0Y2Uk9waGhtS2JLTGlJY2N1cnU2Tl80VkNWTksyT1hMdm9ZaWFpdVRpQl95bUE0bkVUd0xYZHFXX2F4b1VRWUtLMnotV3JhbU9oZDE3eVBXbEt1ZXJyb0RuZkZpTl94UQ?oc=5",
+   "source": "굿모닝충청",
+   "date": "2026-12-27",
    "tags": []
   },
   {
@@ -106,11 +146,14 @@
    "tags": []
   },
   {
-   "title": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부각, 대응에 총력전",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2WnRrZlRIVWlSb2pEVmw4U2pRYThmdVZUNnVORnFmUWNEYzlySDdzSy1DZ3ZIdUdNQmsweTNqdFVhMGJIR25vTWFzUDJSaFR6YlI5Y1ZybEc1MUVLdHhIbHh0ZWhrcThmWEQ3dNIBcEFVX3lxTE1BdnUxX3ZrcFEzaEhCczQzMnNrb1dJVkU5SXNQX1k4djVneGdGUVltYzFqcVJkaUNYdThDVWEzT2xKWHZCZnc2UGtQbVgxQVQyYUhMNTdkQjVBcXZ4ZjhyaVdXSTBwR0V4UU5KWnJueGk?oc=5",
-   "source": "에너지플랫폼뉴스",
-   "date": "2026-12-24",
-   "tags": []
+   "title": "[현장] 발전소 문 닫고 본사마저 떠날까···“IMF 때보다 힘들다” 보령·태안 상권 ‘이중고’",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SeWJqbDdFUE02MHdkRF9aNlI4V3hhN0JvYm5SaV9YQ3FmQzhaZ2xBSVI5WnZLeVhTNGxFNGJ1NElnTFU5eGMwaXhMSkxsU290UVA5QW9ZVHBUZ9IBX0FVX3lxTE9DNjRaTkxGanZpVWlZZkpublF2c09xTlI1a3BiTUlJaWZ0bFAwN0dFZDNmLWtjclZRekJ3eTZoVnV6NlUzRDFqS2lzTXpGVUdnUTdpZDZOLWgtVE16Rmp3?oc=5",
+   "source": "경향신문",
+   "date": "2026-12-25",
+   "tags": [
+    "태안",
+    "보령"
+   ]
   },
   {
    "title": "남부발전, 고양창릉에 LNG 복합발전소 건설…2029년 가동 목표",
@@ -118,22 +161,6 @@
    "source": "서울경제TV",
    "date": "2026-12-24",
    "tags": []
-  },
-  {
-   "title": "남부발전, 고양창릉 LNG발전소 내년 1월 착공",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISjRkeWJUTTR1QVBHeTBFR0hxeUctM2RoUW5vRWxWMWFpTmdSUC1YelZ2TGowLW02bHBueDNfX1k1NlFHYW1CUGgyczY2T2h0dEFleEVVV2RRWVlSM21wdDlZdXU0c1hXMVZ1UzNkM2ZsV3PSAXdBVV95cUxQbFduZ0lHV1BVX21SNVpLV3JWUS03Y1UtNmgzMFp3UG0zaVVmaHgxRklTSnNEd1NoekNaVnR6bE5TY0pwUm9oclU4VzRNZGM1X2VPRTVJbnQxSm40V1hJSGtJb2MybVBRdXc4RGVNOXRhWG1jb3R6aw?oc=5",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-24",
-   "tags": []
-  },
-  {
-   "title": "남동발전 영흥발전본부, 지역주민 초청 영화 상영",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVM2xuSEJNMWdKbzZtV1cwbHE5ck9zaTlUc09TSGZ6ZkdNSHBLVlFrTWh2WlEyMmRvRWVBUVhzeHBRVlZMMDRKV0FQVGNLamhpYjk2ckV3ajdqUGEyZFRtYmhkaXdRZzRVak4zSHhn?oc=5",
-   "source": "투데이에너지",
-   "date": "2026-12-24",
-   "tags": [
-    "영흥"
-   ]
   },
   {
    "title": "영흥발전본부, 지역주민 600여 명 초청 연말 무료 영화 상영",
@@ -149,13 +176,6 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjRE93Y1VaZUV3akFYMkZYN2I4djE4ODhtVnhYUDZpV1o5ZzY1VkJhUllVTFV6OUFIdHRVMThIdWFqc1czMzJKRHUyX3ZFeEtuRlNkcnJja1lGOFnSAWBBVV95cUxOTDM0cVd6eUhkdHlkZFFPUU8wZi02LTRORldXWndYSWVyYl9oejlQVjRIV1VrbjcwTDB5VXdjeWxqcV9ISTJlTURvWUJLbXd1QkV1TnUwYWVCeEpzZ20xT3k?oc=5",
    "source": "연합뉴스",
    "date": "2026-12-23",
-   "tags": []
-  },
-  {
-   "title": "전력수급기본계획 원전 공론화… 재생에너지 보급 실적, 원전 비중 재검토 기준으로",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xak96VXBOLUlQUWl4WlBfLWJXdjA0MXhwOG1RVWx1bHlka2s3VTBVaElEdUJJZTg5bGpKZXMtTkNXTVBZZEVMWXRPWUk4Z0dILV9MZF92MEk2S29mb3FhZ1VyZ2dBODdPRWxmcEthcGs?oc=5",
-   "source": "솔라투데이",
-   "date": "2026-12-21",
    "tags": []
   },
   {
@@ -175,29 +195,6 @@
    "tags": [
     "제주"
    ]
-  },
-  {
-   "title": "시민사회 \"제주도, '탄소중립 역행' LNG발전소 건설계획 철회하라\"",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBORzkxQW96ZEhtUjJuMnA2RTJYd1gyRGRqQ3pPWnY5Vk5jYWg5Ynd4ZGw4eENMVkJWRFlITmtvRUIyYzRsSGVpaFJYeWJQOGtTZGxaaEVRRGxaNjg4WUU5VTVWSW0zZWpzZDNkMzV0WlZ5NzQ?oc=5",
-   "source": "헤드라인제주",
-   "date": "2026-12-18",
-   "tags": [
-    "제주"
-   ]
-  },
-  {
-   "title": "원전 공론화위원회, 전력수급기본계획을 위한 원전 공론화 정책권고안 전달",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CTkFhaTAxS2NXX04yVFlFdG5rUGpibWdrd2tHWDdBS3RTVWRBZkhocjRPdUlMMWtwTUZjUC10WldPdHZWVmZ3eGVraHVpMXpBMkhmVUtnMnNFZGcx?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-17",
-   "tags": []
-  },
-  {
-   "title": "전력수급기본계획 지연 원인·해법 모색… 임이자 의원 토론회 개최",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSElKbDJ3dmtVeUpHbllPVElwTXZxVXpHWllEODItRGxtal9SeWNnREpsWTBIcjk4cFc5NHpuT0V3a3NJenZ6YWphQ29wV3JmZWswRWpNa1d6NWdtRElYWnc1QjVGQTg?oc=5",
-   "source": "영남경제",
-   "date": "2026-12-16",
-   "tags": []
   }
  ]
 }
